@@ -440,6 +440,18 @@
    ]
   },
   {
+   "key": "docling-project/docling#5663",
+   "url": "https://github.com/docling-project/docling/pull/5663",
+   "title": "fix(xlsx): skip only the rich value with a non-integer index",
+   "created": "2026-11-28",
+   "state": "OPEN",
+   "draft": false,
+   "merged": "",
+   "fixes": [
+    "docling-project/docling#5662"
+   ]
+  },
+  {
    "key": "docling-project/docling-core#1092",
    "url": "https://github.com/docling-project/docling-core/pull/1092",
    "title": "fix(doclang): keep empty headings when deserializing DocLang",
@@ -449,6 +461,18 @@
    "merged": "",
    "fixes": [
     "docling-project/docling-core#1091"
+   ]
+  },
+  {
+   "key": "docling-project/docling-core#1095",
+   "url": "https://github.com/docling-project/docling-core/pull/1095",
+   "title": "fix(doclang): serialize the footnotes of a track",
+   "created": "2026-11-28",
+   "state": "OPEN",
+   "draft": false,
+   "merged": "",
+   "fixes": [
+    "docling-project/docling-core#1094"
    ]
   },
   {
@@ -572,6 +596,18 @@
    ]
   },
   {
+   "key": "huggingface/huggingface_hub#5476",
+   "url": "https://github.com/huggingface/huggingface_hub/pull/5476",
+   "title": "[RepoCard] Don't raise OSError for over-long repo ids in RepoCard.load",
+   "created": "2026-11-28",
+   "state": "OPEN",
+   "draft": false,
+   "merged": "",
+   "fixes": [
+    "huggingface/huggingface_hub#5475"
+   ]
+  },
+  {
    "key": "joblib/joblib#1945",
    "url": "https://github.com/joblib/joblib/pull/1945",
    "title": "FIX Memory accepts any os.PathLike location",
@@ -588,9 +624,9 @@
    "url": "https://github.com/msgspec/msgspec/pull/1377",
    "title": "Fix reference leak in `is_namedtuple_class` when `_fields` is not a tuple",
    "created": "2026-11-27",
-   "state": "OPEN",
+   "state": "MERGED",
    "draft": false,
-   "merged": "",
+   "merged": "2026-11-28",
    "fixes": [
     "msgspec/msgspec#1376"
    ]
@@ -700,6 +736,14 @@
    "url": "https://github.com/agno-agi/agno/issues/11833",
    "title": "[Bug] SingleStore.insert() ignores batch_size; all documents go through one loop and one transaction",
    "created": "2026-11-23",
+   "state": "CLOSED",
+   "reason": "COMPLETED"
+  },
+  {
+   "key": "agno-agi/agno#12018",
+   "url": "https://github.com/agno-agi/agno/issues/12018",
+   "title": "[Bug] AgentCoreSandbox.aexec says \"command transport timed out\" when the command exited non-zero and did not time out",
+   "created": "2026-11-28",
    "state": "CLOSED",
    "reason": "COMPLETED"
   },
@@ -832,10 +876,26 @@
    "reason": null
   },
   {
+   "key": "docling-project/docling#5662",
+   "url": "https://github.com/docling-project/docling/issues/5662",
+   "title": "XLSX: one non-numeric rich value image position drops all images placed in cells",
+   "created": "2026-11-28",
+   "state": "OPEN",
+   "reason": null
+  },
+  {
    "key": "docling-project/docling-core#1091",
    "url": "https://github.com/docling-project/docling-core/issues/1091",
    "title": "DocLang deserializer drops an empty `<heading>` that the serializer emits",
    "created": "2026-11-27",
+   "state": "OPEN",
+   "reason": null
+  },
+  {
+   "key": "docling-project/docling-core#1094",
+   "url": "https://github.com/docling-project/docling-core/issues/1094",
+   "title": "fix(doclang): footnotes of a TrackItem are not serialized",
+   "created": "2026-11-28",
    "state": "OPEN",
    "reason": null
   },
@@ -920,6 +980,14 @@
    "reason": "COMPLETED"
   },
   {
+   "key": "huggingface/huggingface_hub#5475",
+   "url": "https://github.com/huggingface/huggingface_hub/issues/5475",
+   "title": "`RepoCard.load` raises OSError (File name too long) instead of treating an over-long string as a repo id",
+   "created": "2026-11-28",
+   "state": "OPEN",
+   "reason": null
+  },
+  {
    "key": "huggingface/sentence-transformers#4388",
    "url": "https://github.com/huggingface/sentence-transformers/issues/4388",
    "title": "LayerNorm.load raises TypeError when config.json has a key outside config_keys",
@@ -972,14 +1040,22 @@
    "url": "https://github.com/msgspec/msgspec/issues/1376",
    "title": "Reference leak in `is_namedtuple_class` when `_fields` is not exactly a tuple",
    "created": "2026-11-27",
-   "state": "OPEN",
-   "reason": null
+   "state": "CLOSED",
+   "reason": "COMPLETED"
   },
   {
    "key": "pylint-dev/pylint#11878",
    "url": "https://github.com/pylint-dev/pylint/issues/11878",
    "title": "unexpected-special-method-signature false positive when `self` is positional-only",
    "created": "2026-11-26",
+   "state": "OPEN",
+   "reason": null
+  },
+  {
+   "key": "pylint-dev/pylint#11884",
+   "url": "https://github.com/pylint-dev/pylint/issues/11884",
+   "title": "protected-access false positive for `mod.Parent._foo(self)` when the base class is written as `mod.Parent`",
+   "created": "2026-11-28",
    "state": "OPEN",
    "reason": null
   },
