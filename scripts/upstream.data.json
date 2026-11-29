@@ -13,6 +13,10 @@
    "stars": "0",
    "about": ""
   },
+  "PyCQA/docformatter": {
+   "stars": "601",
+   "about": "Formats docstrings to follow PEP 257"
+  },
   "Unstructured-IO/unstructured": {
    "stars": "16K",
    "about": "Convert documents to structured data effortlessly. Unstructured is open-source ETL solution for transforming complex documents into clean, structured formats for language models.  Visit our website to learn more about our enterprise grade Platform product for production grade workflows, partitioning, enrichments, chunking and embedding."
@@ -246,6 +250,18 @@
    "draft": false,
    "merged": "2025-11-15",
    "fixes": []
+  },
+  {
+   "key": "PyCQA/docformatter#424",
+   "url": "https://github.com/PyCQA/docformatter/pull/424",
+   "title": "fix: stop the help check at the -- end-of-options marker",
+   "created": "2026-11-29",
+   "state": "OPEN",
+   "draft": false,
+   "merged": "",
+   "fixes": [
+    "PyCQA/docformatter#423"
+   ]
   },
   {
    "key": "Unstructured-IO/unstructured#4671",
@@ -524,6 +540,18 @@
    ]
   },
   {
+   "key": "fsspec/filesystem_spec#2550",
+   "url": "https://github.com/fsspec/filesystem_spec/pull/2550",
+   "title": "Raise FileExistsError when FTPFileSystem.makedirs targets a file",
+   "created": "2026-11-29",
+   "state": "OPEN",
+   "draft": false,
+   "merged": "",
+   "fixes": [
+    "fsspec/filesystem_spec#2549"
+   ]
+  },
+  {
    "key": "hgrecco/pint#2560",
    "url": "https://github.com/hgrecco/pint/pull/2560",
    "title": "Fix numpy.linalg.tensorsolve rejecting positional axes argument",
@@ -688,6 +716,18 @@
    "fixes": [
     "vega/altair#4234"
    ]
+  },
+  {
+   "key": "vega/altair#4248",
+   "url": "https://github.com/vega/altair/pull/4248",
+   "title": "fix: handle embed_options=None in Chart.display()",
+   "created": "2026-11-29",
+   "state": "OPEN",
+   "draft": false,
+   "merged": "",
+   "fixes": [
+    "vega/altair#4247"
+   ]
   }
  ],
  "issues": [
@@ -698,6 +738,14 @@
    "created": "2026-11-05",
    "state": "CLOSED",
    "reason": "COMPLETED"
+  },
+  {
+   "key": "PyCQA/docformatter#423",
+   "url": "https://github.com/PyCQA/docformatter/issues/423",
+   "title": "fix: `-h`/`--help` after `--` prints help instead of being treated as a file name",
+   "created": "2026-11-29",
+   "state": "OPEN",
+   "reason": null
   },
   {
    "key": "Unstructured-IO/unstructured#4670",
@@ -932,6 +980,14 @@
    "reason": null
   },
   {
+   "key": "fsspec/filesystem_spec#2549",
+   "url": "https://github.com/fsspec/filesystem_spec/issues/2549",
+   "title": "FTPFileSystem.makedirs(path, exist_ok=True) silently succeeds when path is an existing file",
+   "created": "2026-11-29",
+   "state": "OPEN",
+   "reason": null
+  },
+  {
    "key": "hgrecco/pint#2559",
    "url": "https://github.com/hgrecco/pint/issues/2559",
    "title": "np.linalg.tensorsolve(a, b, axes) raises TypeError on Quantities when axes is passed positionally",
@@ -984,6 +1040,14 @@
    "url": "https://github.com/huggingface/huggingface_hub/issues/5475",
    "title": "`RepoCard.load` raises OSError (File name too long) instead of treating an over-long string as a repo id",
    "created": "2026-11-28",
+   "state": "OPEN",
+   "reason": null
+  },
+  {
+   "key": "huggingface/huggingface_hub#5485",
+   "url": "https://github.com/huggingface/huggingface_hub/issues/5485",
+   "title": "`snapshot_download` wraps `EgressLimitError` in `LocalEntryNotFoundError` instead of raising it",
+   "created": "2026-11-29",
    "state": "OPEN",
    "reason": null
   },
@@ -1104,6 +1168,14 @@
    "url": "https://github.com/vega/altair/issues/4234",
    "title": "NaN/inf inside a list argument of an expression is written as Python `nan`",
    "created": "2026-11-23",
+   "state": "OPEN",
+   "reason": null
+  },
+  {
+   "key": "vega/altair#4247",
+   "url": "https://github.com/vega/altair/issues/4247",
+   "title": "`Chart.display(...)` raises `AttributeError: 'NoneType' object has no attribute 'copy'` when the renderer is enabled with `embed_options=None`",
+   "created": "2026-11-29",
    "state": "OPEN",
    "reason": null
   }
