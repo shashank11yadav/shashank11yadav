@@ -93,6 +93,10 @@
    "stars": "4.2K",
    "about": "A fast serialization and validation library, with builtin support for JSON, MessagePack, YAML, and TOML"
   },
+  "psf/black": {
+   "stars": "42K",
+   "about": "The uncompromising Python code formatter"
+  },
   "pylint-dev/pylint": {
    "stars": "5.7K",
    "about": "It's not just a linter that annoys you!"
@@ -100,6 +104,10 @@
   "qdrant/qdrant-client": {
    "stars": "1.4K",
    "about": "Python client for Qdrant vector search engine"
+  },
+  "tensorly/tensorly": {
+   "stars": "1.7K",
+   "about": "TensorLy: Tensor Learning in Python."
   },
   "unionai-oss/pandera": {
    "stars": "4.5K",
@@ -261,6 +269,18 @@
    "merged": "",
    "fixes": [
     "PyCQA/docformatter#423"
+   ]
+  },
+  {
+   "key": "PyCQA/docformatter#427",
+   "url": "https://github.com/PyCQA/docformatter/pull/427",
+   "title": "fix: format standard input when in-place is set in the config file",
+   "created": "2026-11-30",
+   "state": "OPEN",
+   "draft": false,
+   "merged": "",
+   "fixes": [
+    "PyCQA/docformatter#426"
    ]
   },
   {
@@ -532,9 +552,9 @@
    "url": "https://github.com/fsspec/filesystem_spec/pull/2518",
    "title": "Ignore Content-Range size for content-encoded HTTP responses",
    "created": "2026-11-25",
-   "state": "OPEN",
+   "state": "MERGED",
    "draft": false,
-   "merged": "",
+   "merged": "2026-11-30",
    "fixes": [
     "fsspec/filesystem_spec#2517"
    ]
@@ -628,7 +648,7 @@
    "url": "https://github.com/huggingface/huggingface_hub/pull/5476",
    "title": "[RepoCard] Don't raise OSError for over-long repo ids in RepoCard.load",
    "created": "2026-11-28",
-   "state": "OPEN",
+   "state": "CLOSED",
    "draft": false,
    "merged": "",
    "fixes": [
@@ -660,6 +680,18 @@
    ]
   },
   {
+   "key": "msgspec/msgspec#1389",
+   "url": "https://github.com/msgspec/msgspec/pull/1389",
+   "title": "Fix Raw fields on required TypedDict keys and default_factory fields",
+   "created": "2026-11-30",
+   "state": "OPEN",
+   "draft": false,
+   "merged": "",
+   "fixes": [
+    "msgspec/msgspec#1388"
+   ]
+  },
+  {
    "key": "pylint-dev/pylint#11879",
    "url": "https://github.com/pylint-dev/pylint/pull/11879",
    "title": "Fix unexpected-special-method-signature false positive for positional-only self",
@@ -680,6 +712,18 @@
    "draft": false,
    "merged": "",
    "fixes": []
+  },
+  {
+   "key": "tensorly/tensorly#721",
+   "url": "https://github.com/tensorly/tensorly/pull/721",
+   "title": "Support rank-one vector factors in cp_flip_sign",
+   "created": "2026-11-30",
+   "state": "OPEN",
+   "draft": false,
+   "merged": "",
+   "fixes": [
+    "tensorly/tensorly#720"
+   ]
   },
   {
    "key": "unionai-oss/pandera#2670",
@@ -744,6 +788,14 @@
    "url": "https://github.com/PyCQA/docformatter/issues/423",
    "title": "fix: `-h`/`--help` after `--` prints help instead of being treated as a file name",
    "created": "2026-11-29",
+   "state": "OPEN",
+   "reason": null
+  },
+  {
+   "key": "PyCQA/docformatter#426",
+   "url": "https://github.com/PyCQA/docformatter/issues/426",
+   "title": "fix: `docformatter -` fails with \"--in-place cannot be used with standard input\" when `in-place = true` is in the config file",
+   "created": "2026-11-30",
    "state": "OPEN",
    "reason": null
   },
@@ -976,8 +1028,8 @@
    "url": "https://github.com/fsspec/filesystem_spec/issues/2517",
    "title": "HTTPFileSystem.info reports the compressed Content-Range total as size for Content-Encoding responses",
    "created": "2026-11-25",
-   "state": "OPEN",
-   "reason": null
+   "state": "CLOSED",
+   "reason": "COMPLETED"
   },
   {
    "key": "fsspec/filesystem_spec#2549",
@@ -1040,16 +1092,16 @@
    "url": "https://github.com/huggingface/huggingface_hub/issues/5475",
    "title": "`RepoCard.load` raises OSError (File name too long) instead of treating an over-long string as a repo id",
    "created": "2026-11-28",
-   "state": "OPEN",
-   "reason": null
+   "state": "CLOSED",
+   "reason": "NOT_PLANNED"
   },
   {
    "key": "huggingface/huggingface_hub#5485",
    "url": "https://github.com/huggingface/huggingface_hub/issues/5485",
    "title": "`snapshot_download` wraps `EgressLimitError` in `LocalEntryNotFoundError` instead of raising it",
    "created": "2026-11-29",
-   "state": "OPEN",
-   "reason": null
+   "state": "CLOSED",
+   "reason": "NOT_PLANNED"
   },
   {
    "key": "huggingface/sentence-transformers#4388",
@@ -1108,6 +1160,22 @@
    "reason": "COMPLETED"
   },
   {
+   "key": "msgspec/msgspec#1388",
+   "url": "https://github.com/msgspec/msgspec/issues/1388",
+   "title": "`msgspec.Raw` as a required `TypedDict` value is rejected: \"Expected `raw`, got `array`\"",
+   "created": "2026-11-30",
+   "state": "OPEN",
+   "reason": null
+  },
+  {
+   "key": "psf/black#5776",
+   "url": "https://github.com/psf/black/issues/5776",
+   "title": "blackd accepts a zero or negative `X-Line-Length` header, unlike `--line-length`",
+   "created": "2026-11-30",
+   "state": "OPEN",
+   "reason": null
+  },
+  {
    "key": "pylint-dev/pylint#11878",
    "url": "https://github.com/pylint-dev/pylint/issues/11878",
    "title": "unexpected-special-method-signature false positive when `self` is positional-only",
@@ -1128,6 +1196,14 @@
    "url": "https://github.com/qdrant/qdrant-client/issues/1659",
    "title": "Local mode: search_matrix_pairs / search_matrix_offsets return empty result for an unknown `using` vector name",
    "created": "2026-11-02",
+   "state": "OPEN",
+   "reason": null
+  },
+  {
+   "key": "tensorly/tensorly#720",
+   "url": "https://github.com/tensorly/tensorly/issues/720",
+   "title": "cp_flip_sign raises IndexError for rank-one CP tensors with vector factors",
+   "created": "2026-11-30",
    "state": "OPEN",
    "reason": null
   },
