@@ -45,6 +45,10 @@
    "stars": "20K",
    "about": "The LLM Evaluation Framework"
   },
+  "cpburnz/python-pathspec": {
+   "stars": "239",
+   "about": "Utility library for gitignore style pattern matching of file paths."
+  },
   "deepset-ai/haystack": {
    "stars": "27K",
    "about": "Open-source AI orchestration framework for building context-engineered, production-ready LLM applications. Design modular pipelines and agent workflows with explicit control over retrieval, routing, memory, and generation. Built for scalable agents, RAG, multimodal applications, semantic search, and conversational systems."
@@ -54,7 +58,7 @@
    "about": "Get your documents ready for gen AI"
   },
   "docling-project/docling-core": {
-   "stars": "305",
+   "stars": "307",
    "about": "Docling core data types and transformations"
   },
   "executablebooks/markdown-it-py": {
@@ -100,6 +104,10 @@
   "pylint-dev/pylint": {
    "stars": "5.7K",
    "about": "It's not just a linter that annoys you!"
+  },
+  "python-visualization/folium": {
+   "stars": "7.4K",
+   "about": "Python Data. Leaflet.js Maps. "
   },
   "qdrant/qdrant-client": {
    "stars": "1.4K",
@@ -404,6 +412,18 @@
    ]
   },
   {
+   "key": "cpburnz/python-pathspec#193",
+   "url": "https://github.com/cpburnz/python-pathspec/pull/193",
+   "title": "Treat a reversed bracket range as a literal in gitignore patterns",
+   "created": "2026-12-01",
+   "state": "OPEN",
+   "draft": false,
+   "merged": "",
+   "fixes": [
+    "cpburnz/python-pathspec#192"
+   ]
+  },
+  {
    "key": "deepset-ai/haystack#13934",
    "url": "https://github.com/deepset-ai/haystack/pull/13934",
    "title": "fix: handle non-list statements in FaithfulnessEvaluator",
@@ -488,13 +508,25 @@
    ]
   },
   {
+   "key": "docling-project/docling#5704",
+   "url": "https://github.com/docling-project/docling/pull/5704",
+   "title": "fix(email): keep display name of Exchange recipients in .msg files",
+   "created": "2026-12-01",
+   "state": "OPEN",
+   "draft": false,
+   "merged": "",
+   "fixes": [
+    "docling-project/docling#5703"
+   ]
+  },
+  {
    "key": "docling-project/docling-core#1092",
    "url": "https://github.com/docling-project/docling-core/pull/1092",
    "title": "fix(doclang): keep empty headings when deserializing DocLang",
    "created": "2026-11-27",
-   "state": "OPEN",
+   "state": "MERGED",
    "draft": false,
-   "merged": "",
+   "merged": "2026-12-01",
    "fixes": [
     "docling-project/docling-core#1091"
    ]
@@ -540,9 +572,9 @@
    "url": "https://github.com/fsspec/filesystem_spec/pull/2502",
    "title": "Raise when WebHDFS delete reports failure",
    "created": "2026-11-23",
-   "state": "OPEN",
+   "state": "MERGED",
    "draft": false,
-   "merged": "",
+   "merged": "2026-12-01",
    "fixes": [
     "fsspec/filesystem_spec#2501"
    ]
@@ -572,6 +604,18 @@
    ]
   },
   {
+   "key": "fsspec/filesystem_spec#2560",
+   "url": "https://github.com/fsspec/filesystem_spec/pull/2560",
+   "title": "Accept a list of paths in WebHDFS.rm",
+   "created": "2026-12-01",
+   "state": "OPEN",
+   "draft": false,
+   "merged": "",
+   "fixes": [
+    "fsspec/filesystem_spec#2559"
+   ]
+  },
+  {
    "key": "hgrecco/pint#2560",
    "url": "https://github.com/hgrecco/pint/pull/2560",
    "title": "Fix numpy.linalg.tensorsolve rejecting positional axes argument",
@@ -593,6 +637,18 @@
    "merged": "",
    "fixes": [
     "hgrecco/pint#2563"
+   ]
+  },
+  {
+   "key": "hgrecco/pint#2597",
+   "url": "https://github.com/hgrecco/pint/pull/2597",
+   "title": "Fix wraps for positional-only parameters with defaults",
+   "created": "2026-12-01",
+   "state": "OPEN",
+   "draft": false,
+   "merged": "",
+   "fixes": [
+    "hgrecco/pint#2596"
    ]
   },
   {
@@ -704,6 +760,18 @@
    ]
   },
   {
+   "key": "python-visualization/folium#2393",
+   "url": "https://github.com/python-visualization/folium/pull/2393",
+   "title": "Return self from DualMap.add_child",
+   "created": "2026-12-01",
+   "state": "OPEN",
+   "draft": false,
+   "merged": "",
+   "fixes": [
+    "python-visualization/folium#2392"
+   ]
+  },
+  {
    "key": "qdrant/qdrant-client#1660",
    "url": "https://github.com/qdrant/qdrant-client/pull/1660",
    "title": "fix(local): reject unknown vector names in search matrix using",
@@ -723,6 +791,18 @@
    "merged": "",
    "fixes": [
     "tensorly/tensorly#720"
+   ]
+  },
+  {
+   "key": "tensorly/tensorly#725",
+   "url": "https://github.com/tensorly/tensorly/pull/725",
+   "title": "Fix constrained_parafac modifying the caller's fixed_modes list",
+   "created": "2026-12-01",
+   "state": "OPEN",
+   "draft": false,
+   "merged": "",
+   "fixes": [
+    "tensorly/tensorly#724"
    ]
   },
   {
@@ -920,6 +1000,14 @@
    "reason": null
   },
   {
+   "key": "cpburnz/python-pathspec#192",
+   "url": "https://github.com/cpburnz/python-pathspec/issues/192",
+   "title": "PathSpec.from_lines('gitignore', ['[z-a]']) raises re.error, Git accepts the pattern",
+   "created": "2026-12-01",
+   "state": "OPEN",
+   "reason": null
+  },
+  {
    "key": "deepset-ai/haystack#13535",
    "url": "https://github.com/deepset-ai/haystack/issues/13535",
    "title": "`ImageContent`, `FileContent` and `TextContent` `from_dict` return the base class when called on a subclass",
@@ -984,12 +1072,20 @@
    "reason": null
   },
   {
+   "key": "docling-project/docling#5703",
+   "url": "https://github.com/docling-project/docling/issues/5703",
+   "title": ".msg: a recipient with a legacy Exchange address loses the To line",
+   "created": "2026-12-01",
+   "state": "OPEN",
+   "reason": null
+  },
+  {
    "key": "docling-project/docling-core#1091",
    "url": "https://github.com/docling-project/docling-core/issues/1091",
    "title": "DocLang deserializer drops an empty `<heading>` that the serializer emits",
    "created": "2026-11-27",
-   "state": "OPEN",
-   "reason": null
+   "state": "CLOSED",
+   "reason": "COMPLETED"
   },
   {
    "key": "docling-project/docling-core#1094",
@@ -1020,8 +1116,8 @@
    "url": "https://github.com/fsspec/filesystem_spec/issues/2501",
    "title": "WebHDFS.rm ignores the `boolean` result of the DELETE call",
    "created": "2026-11-23",
-   "state": "OPEN",
-   "reason": null
+   "state": "CLOSED",
+   "reason": "COMPLETED"
   },
   {
    "key": "fsspec/filesystem_spec#2517",
@@ -1040,6 +1136,14 @@
    "reason": null
   },
   {
+   "key": "fsspec/filesystem_spec#2559",
+   "url": "https://github.com/fsspec/filesystem_spec/issues/2559",
+   "title": "WebHDFS.rm raises TypeError when given a list of paths",
+   "created": "2026-12-01",
+   "state": "OPEN",
+   "reason": null
+  },
+  {
    "key": "hgrecco/pint#2559",
    "url": "https://github.com/hgrecco/pint/issues/2559",
    "title": "np.linalg.tensorsolve(a, b, axes) raises TypeError on Quantities when axes is passed positionally",
@@ -1052,6 +1156,14 @@
    "url": "https://github.com/hgrecco/pint/issues/2563",
    "title": "Quantity.clip() raises DimensionalityError for a compatible-unit bound from another UnitRegistry",
    "created": "2026-11-10",
+   "state": "OPEN",
+   "reason": null
+  },
+  {
+   "key": "hgrecco/pint#2596",
+   "url": "https://github.com/hgrecco/pint/issues/2596",
+   "title": "`ureg.wraps` raises TypeError for functions with defaulted positional-only parameters",
+   "created": "2026-12-01",
    "state": "OPEN",
    "reason": null
   },
@@ -1172,8 +1284,8 @@
    "url": "https://github.com/psf/black/issues/5776",
    "title": "blackd accepts a zero or negative `X-Line-Length` header, unlike `--line-length`",
    "created": "2026-11-30",
-   "state": "OPEN",
-   "reason": null
+   "state": "CLOSED",
+   "reason": "COMPLETED"
   },
   {
    "key": "pylint-dev/pylint#11878",
@@ -1192,6 +1304,14 @@
    "reason": null
   },
   {
+   "key": "python-visualization/folium#2392",
+   "url": "https://github.com/python-visualization/folium/issues/2392",
+   "title": "DualMap.add_child returns None, so chained add_child calls fail",
+   "created": "2026-12-01",
+   "state": "OPEN",
+   "reason": null
+  },
+  {
    "key": "qdrant/qdrant-client#1659",
    "url": "https://github.com/qdrant/qdrant-client/issues/1659",
    "title": "Local mode: search_matrix_pairs / search_matrix_offsets return empty result for an unknown `using` vector name",
@@ -1204,6 +1324,14 @@
    "url": "https://github.com/tensorly/tensorly/issues/720",
    "title": "cp_flip_sign raises IndexError for rank-one CP tensors with vector factors",
    "created": "2026-11-30",
+   "state": "OPEN",
+   "reason": null
+  },
+  {
+   "key": "tensorly/tensorly#724",
+   "url": "https://github.com/tensorly/tensorly/issues/724",
+   "title": "constrained_parafac modifies the caller's fixed_modes list when it contains the last mode",
+   "created": "2026-12-01",
    "state": "OPEN",
    "reason": null
   },
