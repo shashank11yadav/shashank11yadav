@@ -58,7 +58,7 @@
    "about": "Get your documents ready for gen AI"
   },
   "docling-project/docling-core": {
-   "stars": "307",
+   "stars": "308",
    "about": "Docling core data types and transformations"
   },
   "executablebooks/markdown-it-py": {
@@ -420,9 +420,9 @@
    "url": "https://github.com/cpburnz/python-pathspec/pull/193",
    "title": "Treat a reversed bracket range as a literal in gitignore patterns",
    "created": "2026-12-01",
-   "state": "OPEN",
+   "state": "MERGED",
    "draft": false,
-   "merged": "",
+   "merged": "2026-12-03",
    "fixes": [
     "cpburnz/python-pathspec#192"
    ]
@@ -612,11 +612,23 @@
    "url": "https://github.com/fsspec/filesystem_spec/pull/2560",
    "title": "Accept a list of paths in WebHDFS.rm",
    "created": "2026-12-01",
+   "state": "MERGED",
+   "draft": false,
+   "merged": "2026-12-03",
+   "fixes": [
+    "fsspec/filesystem_spec#2559"
+   ]
+  },
+  {
+   "key": "fsspec/filesystem_spec#2566",
+   "url": "https://github.com/fsspec/filesystem_spec/pull/2566",
+   "title": "Keep WebHDFS transaction reads on the committed path",
+   "created": "2026-12-03",
    "state": "OPEN",
    "draft": false,
    "merged": "",
    "fixes": [
-    "fsspec/filesystem_spec#2559"
+    "fsspec/filesystem_spec#2565"
    ]
   },
   {
@@ -752,6 +764,18 @@
    ]
   },
   {
+   "key": "msgspec/msgspec#1408",
+   "url": "https://github.com/msgspec/msgspec/pull/1408",
+   "title": "Only clear KeyError from rename mapping lookups",
+   "created": "2026-12-03",
+   "state": "MERGED",
+   "draft": false,
+   "merged": "2026-12-03",
+   "fixes": [
+    "msgspec/msgspec#1407"
+   ]
+  },
+  {
    "key": "pylint-dev/pylint#11879",
    "url": "https://github.com/pylint-dev/pylint/pull/11879",
    "title": "Fix unexpected-special-method-signature false positive for positional-only self",
@@ -797,6 +821,18 @@
    "merged": "",
    "fixes": [
     "python-visualization/folium#2394"
+   ]
+  },
+  {
+   "key": "python-visualization/folium#2397",
+   "url": "https://github.com/python-visualization/folium/pull/2397",
+   "title": "Accept iterators for ColorLine colors",
+   "created": "2026-12-03",
+   "state": "OPEN",
+   "draft": false,
+   "merged": "",
+   "fixes": [
+    "python-visualization/folium#2396"
    ]
   },
   {
@@ -968,6 +1004,14 @@
    "reason": "COMPLETED"
   },
   {
+   "key": "agno-agi/agno#12127",
+   "url": "https://github.com/agno-agi/agno/issues/12127",
+   "title": "[Bug] AwsBedrock sends the system instruction as a \"developer\" message when system_message_role=\"developer\"",
+   "created": "2026-12-03",
+   "state": "OPEN",
+   "reason": null
+  },
+  {
    "key": "apache/arrow-nanoarrow#1013",
    "url": "https://github.com/apache/arrow-nanoarrow/issues/1013",
    "title": "ArrowIpcDecoderVerifyFooter() reads out of bounds when the footer size is close to INT32_MAX",
@@ -1044,8 +1088,8 @@
    "url": "https://github.com/cpburnz/python-pathspec/issues/192",
    "title": "PathSpec.from_lines('gitignore', ['[z-a]']) raises re.error, Git accepts the pattern",
    "created": "2026-12-01",
-   "state": "OPEN",
-   "reason": null
+   "state": "CLOSED",
+   "reason": "COMPLETED"
   },
   {
    "key": "deepset-ai/haystack#13535",
@@ -1180,6 +1224,14 @@
    "url": "https://github.com/fsspec/filesystem_spec/issues/2559",
    "title": "WebHDFS.rm raises TypeError when given a list of paths",
    "created": "2026-12-01",
+   "state": "CLOSED",
+   "reason": "COMPLETED"
+  },
+  {
+   "key": "fsspec/filesystem_spec#2565",
+   "url": "https://github.com/fsspec/filesystem_spec/issues/2565",
+   "title": "WebHDFS: opening a file for reading inside `fs.transaction` fails with FileNotFoundError",
+   "created": "2026-12-03",
    "state": "OPEN",
    "reason": null
   },
@@ -1320,6 +1372,14 @@
    "reason": null
   },
   {
+   "key": "msgspec/msgspec#1407",
+   "url": "https://github.com/msgspec/msgspec/issues/1407",
+   "title": "Struct `rename=` mapping silently swallows non-KeyError exceptions from `__getitem__`",
+   "created": "2026-12-03",
+   "state": "CLOSED",
+   "reason": "COMPLETED"
+  },
+  {
    "key": "psf/black#5776",
    "url": "https://github.com/psf/black/issues/5776",
    "title": "blackd accepts a zero or negative `X-Line-Length` header, unlike `--line-length`",
@@ -1364,6 +1424,14 @@
    "url": "https://github.com/python-visualization/folium/issues/2394",
    "title": "Search raises KeyError for a TopoJson whose object is a single geometry",
    "created": "2026-12-02",
+   "state": "OPEN",
+   "reason": null
+  },
+  {
+   "key": "python-visualization/folium#2396",
+   "url": "https://github.com/python-visualization/folium/issues/2396",
+   "title": "ColorLine raises ValueError when `colors` is a generator",
+   "created": "2026-12-03",
    "state": "OPEN",
    "reason": null
   },
