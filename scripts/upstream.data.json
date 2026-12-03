@@ -2,7 +2,7 @@
  "user": "shashank11yadav",
  "repos": {
   "Arize-ai/openinference": {
-   "stars": "1.3K",
+   "stars": "1.4K",
    "about": "OpenTelemetry Instrumentation for AI Observability"
   },
   "ModelEarth/projects": {
@@ -102,8 +102,12 @@
    "about": "The uncompromising Python code formatter"
   },
   "pylint-dev/pylint": {
-   "stars": "5.7K",
+   "stars": "5.8K",
    "about": "It's not just a linter that annoys you!"
+  },
+  "python-validators/validators": {
+   "stars": "1.1K",
+   "about": "Python Data Validation for Humans™."
   },
   "python-visualization/folium": {
    "stars": "7.4K",
@@ -272,9 +276,9 @@
    "url": "https://github.com/PyCQA/docformatter/pull/424",
    "title": "fix: stop the help check at the -- end-of-options marker",
    "created": "2026-11-29",
-   "state": "OPEN",
+   "state": "MERGED",
    "draft": false,
-   "merged": "",
+   "merged": "2026-12-03",
    "fixes": [
     "PyCQA/docformatter#423"
    ]
@@ -284,9 +288,9 @@
    "url": "https://github.com/PyCQA/docformatter/pull/427",
    "title": "fix: format standard input when in-place is set in the config file",
    "created": "2026-11-30",
-   "state": "OPEN",
+   "state": "MERGED",
    "draft": false,
-   "merged": "",
+   "merged": "2026-12-03",
    "fixes": [
     "PyCQA/docformatter#426"
    ]
@@ -760,6 +764,18 @@
    ]
   },
   {
+   "key": "python-validators/validators#604",
+   "url": "https://github.com/python-validators/validators/pull/604",
+   "title": "Reject trailing newline in percent-decoded URL userinfo",
+   "created": "2026-12-02",
+   "state": "OPEN",
+   "draft": false,
+   "merged": "",
+   "fixes": [
+    "python-validators/validators#603"
+   ]
+  },
+  {
    "key": "python-visualization/folium#2393",
    "url": "https://github.com/python-visualization/folium/pull/2393",
    "title": "Return self from DualMap.add_child",
@@ -769,6 +785,18 @@
    "merged": "",
    "fixes": [
     "python-visualization/folium#2392"
+   ]
+  },
+  {
+   "key": "python-visualization/folium#2395",
+   "url": "https://github.com/python-visualization/folium/pull/2395",
+   "title": "Fix Search on TopoJson objects that are a single geometry",
+   "created": "2026-12-02",
+   "state": "OPEN",
+   "draft": false,
+   "merged": "",
+   "fixes": [
+    "python-visualization/folium#2394"
    ]
   },
   {
@@ -803,6 +831,18 @@
    "merged": "",
    "fixes": [
     "tensorly/tensorly#724"
+   ]
+  },
+  {
+   "key": "tensorly/tensorly#727",
+   "url": "https://github.com/tensorly/tensorly/pull/727",
+   "title": "Do not modify fixed_modes in non_negative_tucker_hals",
+   "created": "2026-12-02",
+   "state": "OPEN",
+   "draft": false,
+   "merged": "",
+   "fixes": [
+    "tensorly/tensorly#726"
    ]
   },
   {
@@ -868,16 +908,16 @@
    "url": "https://github.com/PyCQA/docformatter/issues/423",
    "title": "fix: `-h`/`--help` after `--` prints help instead of being treated as a file name",
    "created": "2026-11-29",
-   "state": "OPEN",
-   "reason": null
+   "state": "CLOSED",
+   "reason": "COMPLETED"
   },
   {
    "key": "PyCQA/docformatter#426",
    "url": "https://github.com/PyCQA/docformatter/issues/426",
    "title": "fix: `docformatter -` fails with \"--in-place cannot be used with standard input\" when `in-place = true` is in the config file",
    "created": "2026-11-30",
-   "state": "OPEN",
-   "reason": null
+   "state": "CLOSED",
+   "reason": "COMPLETED"
   },
   {
    "key": "Unstructured-IO/unstructured#4670",
@@ -1304,10 +1344,26 @@
    "reason": null
   },
   {
+   "key": "python-validators/validators#603",
+   "url": "https://github.com/python-validators/validators/issues/603",
+   "title": "url(): userinfo with two or more colons accepts a trailing newline (%0A)",
+   "created": "2026-12-02",
+   "state": "OPEN",
+   "reason": null
+  },
+  {
    "key": "python-visualization/folium#2392",
    "url": "https://github.com/python-visualization/folium/issues/2392",
    "title": "DualMap.add_child returns None, so chained add_child calls fail",
    "created": "2026-12-01",
+   "state": "OPEN",
+   "reason": null
+  },
+  {
+   "key": "python-visualization/folium#2394",
+   "url": "https://github.com/python-visualization/folium/issues/2394",
+   "title": "Search raises KeyError for a TopoJson whose object is a single geometry",
+   "created": "2026-12-02",
    "state": "OPEN",
    "reason": null
   },
@@ -1332,6 +1388,14 @@
    "url": "https://github.com/tensorly/tensorly/issues/724",
    "title": "constrained_parafac modifies the caller's fixed_modes list when it contains the last mode",
    "created": "2026-12-01",
+   "state": "OPEN",
+   "reason": null
+  },
+  {
+   "key": "tensorly/tensorly#726",
+   "url": "https://github.com/tensorly/tensorly/issues/726",
+   "title": "non_negative_tucker_hals modifies the caller's fixed_modes list when it contains the last mode",
+   "created": "2026-12-02",
    "state": "OPEN",
    "reason": null
   },
