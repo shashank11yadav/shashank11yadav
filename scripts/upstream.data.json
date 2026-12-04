@@ -69,6 +69,10 @@
    "stars": "1.4K",
    "about": "A specification that python filesystems should adhere to."
   },
+  "fsspec/s3fs": {
+   "stars": "1.0K",
+   "about": "S3 Filesystem "
+  },
   "hgrecco/pint": {
    "stars": "2.8K",
    "about": "Operate and manipulate physical quantities in Python"
@@ -101,9 +105,17 @@
    "stars": "42K",
    "about": "The uncompromising Python code formatter"
   },
+  "pydantic/pydantic-settings": {
+   "stars": "1.5K",
+   "about": "Settings management using pydantic"
+  },
   "pylint-dev/pylint": {
    "stars": "5.8K",
    "about": "It's not just a linter that annoys you!"
+  },
+  "pymc-devs/pymc": {
+   "stars": "9.9K",
+   "about": "Bayesian Modeling and Probabilistic Programming in Python"
   },
   "python-validators/validators": {
    "stars": "1.1K",
@@ -296,6 +308,18 @@
    ]
   },
   {
+   "key": "PyCQA/docformatter#432",
+   "url": "https://github.com/PyCQA/docformatter/pull/432",
+   "title": "fix: read range and docstring-length from INI configuration files as two ints",
+   "created": "2026-12-04",
+   "state": "OPEN",
+   "draft": false,
+   "merged": "",
+   "fixes": [
+    "PyCQA/docformatter#431"
+   ]
+  },
+  {
    "key": "Unstructured-IO/unstructured#4671",
    "url": "https://github.com/Unstructured-IO/unstructured/pull/4671",
    "title": "fix(email): keep the bytes of a binary file inside a multipart/* attachment",
@@ -317,6 +341,18 @@
    "merged": "",
    "fixes": [
     "Unstructured-IO/unstructured#4677"
+   ]
+  },
+  {
+   "key": "Unstructured-IO/unstructured#4887",
+   "url": "https://github.com/Unstructured-IO/unstructured/pull/4887",
+   "title": "fix(xlsx): keep a repeated header label as written instead of Pandas' \"name.1\"",
+   "created": "2026-12-04",
+   "state": "OPEN",
+   "draft": false,
+   "merged": "",
+   "fixes": [
+    "Unstructured-IO/unstructured#4886"
    ]
   },
   {
@@ -380,6 +416,18 @@
    ]
   },
   {
+   "key": "apache/iceberg-python#4620",
+   "url": "https://github.com/apache/iceberg-python/pull/4620",
+   "title": "Raise for an explicit snapshot_id=0 in inspect.files() on a table without snapshots",
+   "created": "2026-12-04",
+   "state": "OPEN",
+   "draft": false,
+   "merged": "",
+   "fixes": [
+    "apache/iceberg-python#4619"
+   ]
+  },
+  {
    "key": "areal-project/AReaL#1973",
    "url": "https://github.com/areal-project/AReaL/pull/1973",
    "title": "fix(engine): recognize SGLang multimodal context overflow 400",
@@ -404,15 +452,39 @@
    ]
   },
   {
-   "key": "confident-ai/deepeval#3818",
-   "url": "https://github.com/confident-ai/deepeval/pull/3818",
-   "title": "fix(classifiers): rank labels whose review failed after reviewed ones",
-   "created": "2026-11-27",
+   "key": "areal-project/AReaL#2059",
+   "url": "https://github.com/areal-project/AReaL/pull/2059",
+   "title": "fix(dataset): count chat template in torl_data length filter",
+   "created": "2026-12-04",
    "state": "OPEN",
    "draft": false,
    "merged": "",
    "fixes": [
+    "areal-project/AReaL#2058"
+   ]
+  },
+  {
+   "key": "confident-ai/deepeval#3818",
+   "url": "https://github.com/confident-ai/deepeval/pull/3818",
+   "title": "fix(classifiers): rank labels whose review failed after reviewed ones",
+   "created": "2026-11-27",
+   "state": "MERGED",
+   "draft": false,
+   "merged": "2026-12-04",
+   "fixes": [
     "confident-ai/deepeval#3817"
+   ]
+  },
+  {
+   "key": "confident-ai/deepeval#3909",
+   "url": "https://github.com/confident-ai/deepeval/pull/3909",
+   "title": "fix(models): treat zero per-token prices as a cost of 0 in token_cost",
+   "created": "2026-12-04",
+   "state": "OPEN",
+   "draft": false,
+   "merged": "",
+   "fixes": [
+    "confident-ai/deepeval#3908"
    ]
   },
   {
@@ -548,6 +620,18 @@
    ]
   },
   {
+   "key": "docling-project/docling-core#1118",
+   "url": "https://github.com/docling-project/docling-core/pull/1118",
+   "title": "fix(serializer): honor per-call page-break params in Markdown and DocTags",
+   "created": "2026-12-04",
+   "state": "OPEN",
+   "draft": false,
+   "merged": "",
+   "fixes": [
+    "docling-project/docling-core#1117"
+   ]
+  },
+  {
    "key": "docling-project/docling-core#970",
    "url": "https://github.com/docling-project/docling-core/pull/970",
    "title": "fix(serializer): keep % and # in LaTeX includegraphics paths",
@@ -629,6 +713,30 @@
    "merged": "",
    "fixes": [
     "fsspec/filesystem_spec#2565"
+   ]
+  },
+  {
+   "key": "fsspec/filesystem_spec#2572",
+   "url": "https://github.com/fsspec/filesystem_spec/pull/2572",
+   "title": "Honor pipe_file mode='create' in JupyterFileSystem",
+   "created": "2026-12-04",
+   "state": "OPEN",
+   "draft": false,
+   "merged": "",
+   "fixes": [
+    "fsspec/filesystem_spec#2571"
+   ]
+  },
+  {
+   "key": "fsspec/s3fs#1105",
+   "url": "https://github.com/fsspec/s3fs/pull/1105",
+   "title": "Reject versioned destinations in pipe_file",
+   "created": "2026-12-04",
+   "state": "OPEN",
+   "draft": false,
+   "merged": "",
+   "fixes": [
+    "fsspec/s3fs#1104"
    ]
   },
   {
@@ -776,6 +884,18 @@
    ]
   },
   {
+   "key": "pydantic/pydantic-settings#1198",
+   "url": "https://github.com/pydantic/pydantic-settings/pull/1198",
+   "title": "Prefer the exact-name secret file over a case-variant match",
+   "created": "2026-12-04",
+   "state": "OPEN",
+   "draft": false,
+   "merged": "",
+   "fixes": [
+    "pydantic/pydantic-settings#1197"
+   ]
+  },
+  {
    "key": "pylint-dev/pylint#11879",
    "url": "https://github.com/pylint-dev/pylint/pull/11879",
    "title": "Fix unexpected-special-method-signature false positive for positional-only self",
@@ -785,6 +905,18 @@
    "merged": "",
    "fixes": [
     "pylint-dev/pylint#11878"
+   ]
+  },
+  {
+   "key": "pymc-devs/pymc#8698",
+   "url": "https://github.com/pymc-devs/pymc/pull/8698",
+   "title": "Fix xarray DataArray coord unwrapping in Model.set_dim",
+   "created": "2026-12-04",
+   "state": "OPEN",
+   "draft": true,
+   "merged": "",
+   "fixes": [
+    "pymc-devs/pymc#8697"
    ]
   },
   {
@@ -956,6 +1088,14 @@
    "reason": "COMPLETED"
   },
   {
+   "key": "PyCQA/docformatter#431",
+   "url": "https://github.com/PyCQA/docformatter/issues/431",
+   "title": "`range` and `docstring-length` in setup.cfg/tox.ini are not split into two ints (\"invalid int value\")",
+   "created": "2026-12-04",
+   "state": "OPEN",
+   "reason": null
+  },
+  {
    "key": "Unstructured-IO/unstructured#4670",
    "url": "https://github.com/Unstructured-IO/unstructured/issues/4670",
    "title": "bug/partition-email-corrupts-nested-multipart-attachment",
@@ -978,6 +1118,14 @@
    "created": "2026-11-10",
    "state": "CLOSED",
    "reason": "COMPLETED"
+  },
+  {
+   "key": "Unstructured-IO/unstructured#4886",
+   "url": "https://github.com/Unstructured-IO/unstructured/issues/4886",
+   "title": "bug/xlsx-repeated-header-label-renamed",
+   "created": "2026-12-04",
+   "state": "OPEN",
+   "reason": null
   },
   {
    "key": "agno-agi/agno#11434",
@@ -1008,6 +1156,14 @@
    "url": "https://github.com/agno-agi/agno/issues/12127",
    "title": "[Bug] AwsBedrock sends the system instruction as a \"developer\" message when system_message_role=\"developer\"",
    "created": "2026-12-03",
+   "state": "OPEN",
+   "reason": null
+  },
+  {
+   "key": "agno-agi/agno#12151",
+   "url": "https://github.com/agno-agi/agno/issues/12151",
+   "title": "[Bug] CSV, text and markdown readers cut a stream's document name at the first dot (`prices.us.csv` -> `prices`)",
+   "created": "2026-12-04",
    "state": "OPEN",
    "reason": null
   },
@@ -1060,6 +1216,14 @@
    "reason": null
   },
   {
+   "key": "apache/iceberg-python#4619",
+   "url": "https://github.com/apache/iceberg-python/issues/4619",
+   "title": "inspect.files(snapshot_id=0) returns a table instead of raising on a table with no snapshots",
+   "created": "2026-12-04",
+   "state": "OPEN",
+   "reason": null
+  },
+  {
    "key": "areal-project/AReaL#1972",
    "url": "https://github.com/areal-project/AReaL/issues/1972",
    "title": "[BUG] SGLangBackend.is_generation_rejection misses SGLang's multimodal \"prompt is too long\" 400",
@@ -1076,10 +1240,26 @@
    "reason": null
   },
   {
+   "key": "areal-project/AReaL#2058",
+   "url": "https://github.com/areal-project/AReaL/issues/2058",
+   "title": "[BUG] torl_data RL length filter ignores the chat template and generation prompt",
+   "created": "2026-12-04",
+   "state": "OPEN",
+   "reason": null
+  },
+  {
    "key": "confident-ai/deepeval#3817",
    "url": "https://github.com/confident-ai/deepeval/issues/3817",
    "title": "Classifier multi_label: label whose review failed is ranked ahead of reviewed labels",
    "created": "2026-11-27",
+   "state": "CLOSED",
+   "reason": "COMPLETED"
+  },
+  {
+   "key": "confident-ai/deepeval#3908",
+   "url": "https://github.com/confident-ai/deepeval/issues/3908",
+   "title": "token_cost returns None instead of 0 when per-token prices are explicitly 0",
+   "created": "2026-12-04",
    "state": "OPEN",
    "reason": null
   },
@@ -1180,6 +1360,14 @@
    "reason": null
   },
   {
+   "key": "docling-project/docling-core#1117",
+   "url": "https://github.com/docling-project/docling-core/issues/1117",
+   "title": "fix(serializer): per-call `page_break_placeholder` is ignored by `MarkdownDocSerializer.serialize()`",
+   "created": "2026-12-04",
+   "state": "OPEN",
+   "reason": null
+  },
+  {
    "key": "docling-project/docling-core#969",
    "url": "https://github.com/docling-project/docling-core/issues/969",
    "title": "LaTeXDocSerializer does not escape the image path in `\\includegraphics`, so \"%\" breaks the output",
@@ -1232,6 +1420,22 @@
    "url": "https://github.com/fsspec/filesystem_spec/issues/2565",
    "title": "WebHDFS: opening a file for reading inside `fs.transaction` fails with FileNotFoundError",
    "created": "2026-12-03",
+   "state": "OPEN",
+   "reason": null
+  },
+  {
+   "key": "fsspec/filesystem_spec#2571",
+   "url": "https://github.com/fsspec/filesystem_spec/issues/2571",
+   "title": "JupyterFileSystem.pipe_file ignores mode=\"create\" and overwrites an existing file",
+   "created": "2026-12-04",
+   "state": "OPEN",
+   "reason": null
+  },
+  {
+   "key": "fsspec/s3fs#1104",
+   "url": "https://github.com/fsspec/s3fs/issues/1104",
+   "title": "pipe_file silently ignores ?versionId in the destination and writes a new version",
+   "created": "2026-12-04",
    "state": "OPEN",
    "reason": null
   },
@@ -1388,6 +1592,14 @@
    "reason": "COMPLETED"
   },
   {
+   "key": "pydantic/pydantic-settings#1197",
+   "url": "https://github.com/pydantic/pydantic-settings/issues/1197",
+   "title": "`secrets_dir` with `case_sensitive=False` picks the first case-insensitive match, not the exact-name file",
+   "created": "2026-12-04",
+   "state": "OPEN",
+   "reason": null
+  },
+  {
    "key": "pylint-dev/pylint#11878",
    "url": "https://github.com/pylint-dev/pylint/issues/11878",
    "title": "unexpected-special-method-signature false positive when `self` is positional-only",
@@ -1400,6 +1612,14 @@
    "url": "https://github.com/pylint-dev/pylint/issues/11884",
    "title": "protected-access false positive for `mod.Parent._foo(self)` when the base class is written as `mod.Parent`",
    "created": "2026-11-28",
+   "state": "OPEN",
+   "reason": null
+  },
+  {
+   "key": "pymc-devs/pymc#8697",
+   "url": "https://github.com/pymc-devs/pymc/issues/8697",
+   "title": "BUG: `Model.set_dim` stores xarray DataArray coord values as a tuple of 0-d DataArrays",
+   "created": "2026-12-04",
    "state": "OPEN",
    "reason": null
   },
