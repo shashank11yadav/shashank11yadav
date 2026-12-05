@@ -144,6 +144,18 @@
  },
  "pull_requests": [
   {
+   "key": "Arize-ai/openinference#4560",
+   "url": "https://github.com/Arize-ai/openinference/pull/4560",
+   "title": "fix(openai-agents): keep generated image base64 out of output.value",
+   "created": "2026-12-05",
+   "state": "OPEN",
+   "draft": false,
+   "merged": "",
+   "fixes": [
+    "Arize-ai/openinference#4559"
+   ]
+  },
+  {
    "key": "ModelEarth/projects#29",
    "url": "https://github.com/ModelEarth/projects/pull/29",
    "title": "Expand repository tracking from 12 to 34 repositories",
@@ -740,6 +752,18 @@
    ]
   },
   {
+   "key": "fsspec/s3fs#1107",
+   "url": "https://github.com/fsspec/s3fs/pull/1107",
+   "title": "Cancel pending part uploads when a parallel upload fails",
+   "created": "2026-12-05",
+   "state": "OPEN",
+   "draft": false,
+   "merged": "",
+   "fixes": [
+    "fsspec/s3fs#1106"
+   ]
+  },
+  {
    "key": "hgrecco/pint#2560",
    "url": "https://github.com/hgrecco/pint/pull/2560",
    "title": "Fix numpy.linalg.tensorsolve rejecting positional axes argument",
@@ -881,6 +905,18 @@
    "merged": "2026-12-03",
    "fixes": [
     "msgspec/msgspec#1407"
+   ]
+  },
+  {
+   "key": "msgspec/msgspec#1410",
+   "url": "https://github.com/msgspec/msgspec/pull/1410",
+   "title": "Only clear AttributeError from `__post_init__` lookups",
+   "created": "2026-12-05",
+   "state": "MERGED",
+   "draft": false,
+   "merged": "2026-12-05",
+   "fixes": [
+    "msgspec/msgspec#1409"
    ]
   },
   {
@@ -1070,6 +1106,14 @@
    "created": "2026-11-05",
    "state": "CLOSED",
    "reason": "COMPLETED"
+  },
+  {
+   "key": "Arize-ai/openinference#4559",
+   "url": "https://github.com/Arize-ai/openinference/issues/4559",
+   "title": "[bug] openai-agents: output.value embeds the full base64 image_generation_call result and ignores base64_image_max_length",
+   "created": "2026-12-05",
+   "state": "OPEN",
+   "reason": null
   },
   {
    "key": "PyCQA/docformatter#423",
@@ -1440,6 +1484,14 @@
    "reason": null
   },
   {
+   "key": "fsspec/s3fs#1106",
+   "url": "https://github.com/fsspec/s3fs/issues/1106",
+   "title": "put_file leaves sibling upload_part requests running after a part fails and the upload is aborted",
+   "created": "2026-12-05",
+   "state": "OPEN",
+   "reason": null
+  },
+  {
    "key": "hgrecco/pint#2559",
    "url": "https://github.com/hgrecco/pint/issues/2559",
    "title": "np.linalg.tensorsolve(a, b, axes) raises TypeError on Quantities when axes is passed positionally",
@@ -1584,6 +1636,14 @@
    "reason": "COMPLETED"
   },
   {
+   "key": "msgspec/msgspec#1409",
+   "url": "https://github.com/msgspec/msgspec/issues/1409",
+   "title": "Struct class creation silently drops `__post_init__` when looking it up raises a non-AttributeError",
+   "created": "2026-12-05",
+   "state": "CLOSED",
+   "reason": "COMPLETED"
+  },
+  {
    "key": "psf/black#5776",
    "url": "https://github.com/psf/black/issues/5776",
    "title": "blackd accepts a zero or negative `X-Line-Length` header, unlike `--line-length`",
@@ -1612,8 +1672,8 @@
    "url": "https://github.com/pylint-dev/pylint/issues/11884",
    "title": "protected-access false positive for `mod.Parent._foo(self)` when the base class is written as `mod.Parent`",
    "created": "2026-11-28",
-   "state": "OPEN",
-   "reason": null
+   "state": "CLOSED",
+   "reason": "COMPLETED"
   },
   {
    "key": "pymc-devs/pymc#8697",
