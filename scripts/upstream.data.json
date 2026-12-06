@@ -58,7 +58,7 @@
    "about": "Get your documents ready for gen AI"
   },
   "docling-project/docling-core": {
-   "stars": "308",
+   "stars": "307",
    "about": "Docling core data types and transformations"
   },
   "executablebooks/markdown-it-py": {
@@ -324,11 +324,23 @@
    "url": "https://github.com/PyCQA/docformatter/pull/432",
    "title": "fix: read range and docstring-length from INI configuration files as two ints",
    "created": "2026-12-04",
+   "state": "MERGED",
+   "draft": false,
+   "merged": "2026-12-06",
+   "fixes": [
+    "PyCQA/docformatter#431"
+   ]
+  },
+  {
+   "key": "PyCQA/docformatter#436",
+   "url": "https://github.com/PyCQA/docformatter/pull/436",
+   "title": "fix: format standard input when recursive is set in the config file",
+   "created": "2026-12-06",
    "state": "OPEN",
    "draft": false,
    "merged": "",
    "fixes": [
-    "PyCQA/docformatter#431"
+    "PyCQA/docformatter#435"
    ]
   },
   {
@@ -497,6 +509,30 @@
    "merged": "",
    "fixes": [
     "confident-ai/deepeval#3908"
+   ]
+  },
+  {
+   "key": "confident-ai/deepeval#3958",
+   "url": "https://github.com/confident-ai/deepeval/pull/3958",
+   "title": "fix(voice): end the WebRTC call when the peer connection fails or closes",
+   "created": "2026-12-06",
+   "state": "OPEN",
+   "draft": false,
+   "merged": "",
+   "fixes": [
+    "confident-ai/deepeval#3957"
+   ]
+  },
+  {
+   "key": "confident-ai/deepeval#3960",
+   "url": "https://github.com/confident-ai/deepeval/pull/3960",
+   "title": "fix: LocalModel always sends temperature (default 0.0), breaking servers/models that reject it",
+   "created": "2026-12-06",
+   "state": "OPEN",
+   "draft": false,
+   "merged": "",
+   "fixes": [
+    "confident-ai/deepeval#3959"
    ]
   },
   {
@@ -1136,6 +1172,14 @@
    "url": "https://github.com/PyCQA/docformatter/issues/431",
    "title": "`range` and `docstring-length` in setup.cfg/tox.ini are not split into two ints (\"invalid int value\")",
    "created": "2026-12-04",
+   "state": "CLOSED",
+   "reason": "COMPLETED"
+  },
+  {
+   "key": "PyCQA/docformatter#435",
+   "url": "https://github.com/PyCQA/docformatter/issues/435",
+   "title": "`recursive = true` in the config file makes `docformatter -` fail with \"--recursive cannot be used with standard input\"",
+   "created": "2026-12-06",
    "state": "OPEN",
    "reason": null
   },
@@ -1304,6 +1348,22 @@
    "url": "https://github.com/confident-ai/deepeval/issues/3908",
    "title": "token_cost returns None instead of 0 when per-token prices are explicitly 0",
    "created": "2026-12-04",
+   "state": "OPEN",
+   "reason": null
+  },
+  {
+   "key": "confident-ai/deepeval#3957",
+   "url": "https://github.com/confident-ai/deepeval/issues/3957",
+   "title": "WebRTCConnector never reports call_ended when the peer connection fails or closes",
+   "created": "2026-12-06",
+   "state": "OPEN",
+   "reason": null
+  },
+  {
+   "key": "confident-ai/deepeval#3959",
+   "url": "https://github.com/confident-ai/deepeval/issues/3959",
+   "title": "LocalModel always sends temperature=0.0, so servers that reject it return 400",
+   "created": "2026-12-06",
    "state": "OPEN",
    "reason": null
   },
@@ -1650,6 +1710,14 @@
    "created": "2026-11-30",
    "state": "CLOSED",
    "reason": "COMPLETED"
+  },
+  {
+   "key": "psf/black#5811",
+   "url": "https://github.com/psf/black/issues/5811",
+   "title": "AttributeError when pyproject.toml has a non-table `project` value next to [tool.black]",
+   "created": "2026-12-06",
+   "state": "OPEN",
+   "reason": null
   },
   {
    "key": "pydantic/pydantic-settings#1197",
