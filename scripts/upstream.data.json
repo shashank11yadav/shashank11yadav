@@ -38,7 +38,7 @@
    "about": "PyIceberg"
   },
   "areal-project/AReaL": {
-   "stars": "5.9K",
+   "stars": "6.0K",
    "about": "The RL Bridge for LLM-based Agent Applications. Made Simple & Flexible."
   },
   "confident-ai/deepeval": {
@@ -58,7 +58,7 @@
    "about": "Get your documents ready for gen AI"
   },
   "docling-project/docling-core": {
-   "stars": "307",
+   "stars": "306",
    "about": "Docling core data types and transformations"
   },
   "executablebooks/markdown-it-py": {
@@ -134,7 +134,7 @@
    "about": "TensorLy: Tensor Learning in Python."
   },
   "unionai-oss/pandera": {
-   "stars": "4.5K",
+   "stars": "4.6K",
    "about": "A light-weight, flexible, and expressive statistical data testing library"
   },
   "vega/altair": {
@@ -336,9 +336,9 @@
    "url": "https://github.com/PyCQA/docformatter/pull/436",
    "title": "fix: format standard input when recursive is set in the config file",
    "created": "2026-12-06",
-   "state": "OPEN",
+   "state": "MERGED",
    "draft": false,
-   "merged": "",
+   "merged": "2026-12-07",
    "fixes": [
     "PyCQA/docformatter#435"
    ]
@@ -1078,9 +1078,9 @@
    "url": "https://github.com/tensorly/tensorly/pull/727",
    "title": "Do not modify fixed_modes in non_negative_tucker_hals",
    "created": "2026-12-02",
-   "state": "OPEN",
+   "state": "MERGED",
    "draft": false,
-   "merged": "",
+   "merged": "2026-12-07",
    "fixes": [
     "tensorly/tensorly#726"
    ]
@@ -1180,8 +1180,8 @@
    "url": "https://github.com/PyCQA/docformatter/issues/435",
    "title": "`recursive = true` in the config file makes `docformatter -` fail with \"--recursive cannot be used with standard input\"",
    "created": "2026-12-06",
-   "state": "OPEN",
-   "reason": null
+   "state": "CLOSED",
+   "reason": "COMPLETED"
   },
   {
    "key": "Unstructured-IO/unstructured#4670",
@@ -1716,8 +1716,8 @@
    "url": "https://github.com/psf/black/issues/5811",
    "title": "AttributeError when pyproject.toml has a non-table `project` value next to [tool.black]",
    "created": "2026-12-06",
-   "state": "OPEN",
-   "reason": null
+   "state": "CLOSED",
+   "reason": "COMPLETED"
   },
   {
    "key": "pydantic/pydantic-settings#1197",
@@ -1812,8 +1812,8 @@
    "url": "https://github.com/tensorly/tensorly/issues/726",
    "title": "non_negative_tucker_hals modifies the caller's fixed_modes list when it contains the last mode",
    "created": "2026-12-02",
-   "state": "OPEN",
-   "reason": null
+   "state": "CLOSED",
+   "reason": "COMPLETED"
   },
   {
    "key": "unionai-oss/pandera#2639",
