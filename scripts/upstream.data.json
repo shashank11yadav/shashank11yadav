@@ -125,6 +125,10 @@
    "stars": "7.4K",
    "about": "Python Data. Leaflet.js Maps. "
   },
+  "pytorch/rl": {
+   "stars": "3.6K",
+   "about": "A modular, primitive-first, python-first PyTorch library for Reinforcement Learning."
+  },
   "qdrant/qdrant-client": {
    "stars": "1.4K",
    "about": "Python client for Qdrant vector search engine"
@@ -488,6 +492,18 @@
    ]
   },
   {
+   "key": "areal-project/AReaL#2085",
+   "url": "https://github.com/areal-project/AReaL/pull/2085",
+   "title": "fix(v2): stop resubmitting SGLang running timeouts in the bridge",
+   "created": "2026-12-07",
+   "state": "OPEN",
+   "draft": false,
+   "merged": "",
+   "fixes": [
+    "areal-project/AReaL#2084"
+   ]
+  },
+  {
    "key": "confident-ai/deepeval#3818",
    "url": "https://github.com/confident-ai/deepeval/pull/3818",
    "title": "fix(classifiers): rank labels whose review failed after reviewed ones",
@@ -732,9 +748,9 @@
    "url": "https://github.com/fsspec/filesystem_spec/pull/2550",
    "title": "Raise FileExistsError when FTPFileSystem.makedirs targets a file",
    "created": "2026-11-29",
-   "state": "OPEN",
+   "state": "MERGED",
    "draft": false,
-   "merged": "",
+   "merged": "2026-12-07",
    "fixes": [
     "fsspec/filesystem_spec#2549"
    ]
@@ -956,6 +972,18 @@
    ]
   },
   {
+   "key": "msgspec/msgspec#1414",
+   "url": "https://github.com/msgspec/msgspec/pull/1414",
+   "title": "Only clear AttributeError when looking up `__dataclass_fields__` on an instance",
+   "created": "2026-12-07",
+   "state": "OPEN",
+   "draft": false,
+   "merged": "",
+   "fixes": [
+    "msgspec/msgspec#1413"
+   ]
+  },
+  {
    "key": "pydantic/pydantic-settings#1198",
    "url": "https://github.com/pydantic/pydantic-settings/pull/1198",
    "title": "Prefer the exact-name secret file over a case-variant match",
@@ -977,6 +1005,18 @@
    "merged": "",
    "fixes": [
     "pylint-dev/pylint#11878"
+   ]
+  },
+  {
+   "key": "pylint-dev/pylint#11938",
+   "url": "https://github.com/pylint-dev/pylint/pull/11938",
+   "title": "Fix false negative for deprecated unittest loader functions",
+   "created": "2026-12-07",
+   "state": "OPEN",
+   "draft": false,
+   "merged": "",
+   "fixes": [
+    "pylint-dev/pylint#11937"
    ]
   },
   {
@@ -1336,6 +1376,14 @@
    "reason": null
   },
   {
+   "key": "areal-project/AReaL#2084",
+   "url": "https://github.com/areal-project/AReaL/issues/2084",
+   "title": "[BUG] v2 SGLang bridge does not raise ModelExecutionTimeoutError on a backend running timeout, so the request is resubmitted",
+   "created": "2026-12-07",
+   "state": "OPEN",
+   "reason": null
+  },
+  {
    "key": "confident-ai/deepeval#3817",
    "url": "https://github.com/confident-ai/deepeval/issues/3817",
    "title": "Classifier multi_label: label whose review failed is ranked ahead of reviewed labels",
@@ -1508,8 +1556,8 @@
    "url": "https://github.com/fsspec/filesystem_spec/issues/2549",
    "title": "FTPFileSystem.makedirs(path, exist_ok=True) silently succeeds when path is an existing file",
    "created": "2026-11-29",
-   "state": "OPEN",
-   "reason": null
+   "state": "CLOSED",
+   "reason": "COMPLETED"
   },
   {
    "key": "fsspec/filesystem_spec#2559",
@@ -1704,6 +1752,14 @@
    "reason": "COMPLETED"
   },
   {
+   "key": "msgspec/msgspec#1413",
+   "url": "https://github.com/msgspec/msgspec/issues/1413",
+   "title": "Only clear AttributeError when looking up `__dataclass_fields__` on an instance",
+   "created": "2026-12-07",
+   "state": "OPEN",
+   "reason": null
+  },
+  {
    "key": "psf/black#5776",
    "url": "https://github.com/psf/black/issues/5776",
    "title": "blackd accepts a zero or negative `X-Line-Length` header, unlike `--line-length`",
@@ -1744,6 +1800,14 @@
    "reason": "COMPLETED"
   },
   {
+   "key": "pylint-dev/pylint#11937",
+   "url": "https://github.com/pylint-dev/pylint/issues/11937",
+   "title": "`deprecated-method` is not emitted for `unittest.makeSuite()`",
+   "created": "2026-12-07",
+   "state": "OPEN",
+   "reason": null
+  },
+  {
    "key": "pymc-devs/pymc#8697",
    "url": "https://github.com/pymc-devs/pymc/issues/8697",
    "title": "BUG: `Model.set_dim` stores xarray DataArray coord values as a tuple of 0-d DataArrays",
@@ -1780,6 +1844,14 @@
    "url": "https://github.com/python-visualization/folium/issues/2396",
    "title": "ColorLine raises ValueError when `colors` is a generator",
    "created": "2026-12-03",
+   "state": "OPEN",
+   "reason": null
+  },
+  {
+   "key": "pytorch/rl#4829",
+   "url": "https://github.com/pytorch/rl/issues/4829",
+   "title": "[BUG] Collector.async_shutdown() raises \"cannot join current thread\" when called from the collector's own thread",
+   "created": "2026-12-07",
    "state": "OPEN",
    "reason": null
   },
