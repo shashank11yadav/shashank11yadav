@@ -160,6 +160,18 @@
    ]
   },
   {
+   "key": "Arize-ai/openinference#4634",
+   "url": "https://github.com/Arize-ai/openinference/pull/4634",
+   "title": "fix(groq): record exception and set ERROR status when stream close() raises",
+   "created": "2026-12-08",
+   "state": "OPEN",
+   "draft": false,
+   "merged": "",
+   "fixes": [
+    "Arize-ai/openinference#4633"
+   ]
+  },
+  {
    "key": "ModelEarth/projects#29",
    "url": "https://github.com/ModelEarth/projects/pull/29",
    "title": "Expand repository tracking from 12 to 34 repositories",
@@ -345,6 +357,18 @@
    "merged": "2026-12-07",
    "fixes": [
     "PyCQA/docformatter#435"
+   ]
+  },
+  {
+   "key": "PyCQA/docformatter#443",
+   "url": "https://github.com/PyCQA/docformatter/pull/443",
+   "title": "fix: report non-integer wrap and tab-width values in config files",
+   "created": "2026-12-08",
+   "state": "OPEN",
+   "draft": false,
+   "merged": "",
+   "fixes": [
+    "PyCQA/docformatter#442"
    ]
   },
   {
@@ -568,9 +592,9 @@
    "url": "https://github.com/deepset-ai/haystack/pull/13934",
    "title": "fix: handle non-list statements in FaithfulnessEvaluator",
    "created": "2026-11-25",
-   "state": "OPEN",
+   "state": "MERGED",
    "draft": false,
-   "merged": "",
+   "merged": "2026-12-08",
    "fixes": [
     "deepset-ai/haystack#13933"
    ]
@@ -789,6 +813,18 @@
    "merged": "",
    "fixes": [
     "fsspec/filesystem_spec#2571"
+   ]
+  },
+  {
+   "key": "fsspec/filesystem_spec#2593",
+   "url": "https://github.com/fsspec/filesystem_spec/pull/2593",
+   "title": "Reject \"..\" escapes from Arrow-wrapped local roots in DirFileSystem",
+   "created": "2026-12-08",
+   "state": "OPEN",
+   "draft": false,
+   "merged": "",
+   "fixes": [
+    "fsspec/filesystem_spec#2592"
    ]
   },
   {
@@ -1142,9 +1178,9 @@
    "url": "https://github.com/vega/altair/pull/4233",
    "title": "fix: Convert inf in nullable Float32/Float64 columns to null",
    "created": "2026-11-23",
-   "state": "OPEN",
+   "state": "MERGED",
    "draft": false,
-   "merged": "",
+   "merged": "2026-12-08",
    "fixes": [
     "vega/altair#4232"
    ]
@@ -1192,6 +1228,14 @@
    "reason": null
   },
   {
+   "key": "Arize-ai/openinference#4633",
+   "url": "https://github.com/Arize-ai/openinference/issues/4633",
+   "title": "[bug] groq: stream close()/aclose() does not record a failing close on the span",
+   "created": "2026-12-08",
+   "state": "OPEN",
+   "reason": null
+  },
+  {
    "key": "PyCQA/docformatter#423",
    "url": "https://github.com/PyCQA/docformatter/issues/423",
    "title": "fix: `-h`/`--help` after `--` prints help instead of being treated as a file name",
@@ -1222,6 +1266,14 @@
    "created": "2026-12-06",
    "state": "CLOSED",
    "reason": "COMPLETED"
+  },
+  {
+   "key": "PyCQA/docformatter#442",
+   "url": "https://github.com/PyCQA/docformatter/issues/442",
+   "title": "fix: invalid integer in setup.cfg `wrap-summaries` gives a ValueError traceback instead of a parser error",
+   "created": "2026-12-08",
+   "state": "OPEN",
+   "reason": null
   },
   {
    "key": "Unstructured-IO/unstructured#4670",
@@ -1436,8 +1488,8 @@
    "url": "https://github.com/deepset-ai/haystack/issues/13933",
    "title": "FaithfulnessEvaluator raises TypeError on a null `statements` value even with raise_on_failure=False",
    "created": "2026-11-25",
-   "state": "OPEN",
-   "reason": null
+   "state": "CLOSED",
+   "reason": "COMPLETED"
   },
   {
    "key": "docling-project/docling#5142",
@@ -1580,6 +1632,14 @@
    "url": "https://github.com/fsspec/filesystem_spec/issues/2571",
    "title": "JupyterFileSystem.pipe_file ignores mode=\"create\" and overwrites an existing file",
    "created": "2026-12-04",
+   "state": "OPEN",
+   "reason": null
+  },
+  {
+   "key": "fsspec/filesystem_spec#2592",
+   "url": "https://github.com/fsspec/filesystem_spec/issues/2592",
+   "title": "DirFileSystem: \"..\" root guard is skipped for ArrowFSWrapper over pyarrow's LocalFileSystem",
+   "created": "2026-12-08",
    "state": "OPEN",
    "reason": null
   },
@@ -1856,6 +1916,14 @@
    "reason": null
   },
   {
+   "key": "pytorch/rl#4832",
+   "url": "https://github.com/pytorch/rl/issues/4832",
+   "title": "[BUG] DreamerActorLoss.lambda_target returns one-step targets instead of the TD(lambda) recursion",
+   "created": "2026-12-08",
+   "state": "OPEN",
+   "reason": null
+  },
+  {
    "key": "qdrant/qdrant-client#1659",
    "url": "https://github.com/qdrant/qdrant-client/issues/1659",
    "title": "Local mode: search_matrix_pairs / search_matrix_offsets return empty result for an unknown `using` vector name",
@@ -1916,8 +1984,8 @@
    "url": "https://github.com/vega/altair/issues/4232",
    "title": "Infinite values in pandas nullable Float32/Float64 columns are written as `Infinity` in the chart spec",
    "created": "2026-11-23",
-   "state": "OPEN",
-   "reason": null
+   "state": "CLOSED",
+   "reason": "COMPLETED"
   },
   {
    "key": "vega/altair#4234",
