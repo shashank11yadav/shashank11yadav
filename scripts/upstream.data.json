@@ -46,7 +46,7 @@
    "about": "The LLM Evaluation Framework"
   },
   "cpburnz/python-pathspec": {
-   "stars": "239",
+   "stars": "240",
    "about": "Utility library for gitignore style pattern matching of file paths."
   },
   "deepset-ai/haystack": {
@@ -126,7 +126,7 @@
    "about": "Python Data. Leaflet.js Maps. "
   },
   "pytorch/rl": {
-   "stars": "3.6K",
+   "stars": "3.7K",
    "about": "A modular, primitive-first, python-first PyTorch library for Reinforcement Learning."
   },
   "qdrant/qdrant-client": {
