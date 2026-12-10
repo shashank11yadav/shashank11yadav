@@ -58,7 +58,7 @@
    "about": "Get your documents ready for gen AI"
   },
   "docling-project/docling-core": {
-   "stars": "306",
+   "stars": "307",
    "about": "Docling core data types and transformations"
   },
   "executablebooks/markdown-it-py": {
@@ -169,6 +169,18 @@
    "merged": "2026-12-09",
    "fixes": [
     "Arize-ai/openinference#4633"
+   ]
+  },
+  {
+   "key": "Arize-ai/openinference#4667",
+   "url": "https://github.com/Arize-ai/openinference/pull/4667",
+   "title": "fix(together): record exception and set ERROR status when stream.close() raises",
+   "created": "2026-12-10",
+   "state": "OPEN",
+   "draft": false,
+   "merged": "",
+   "fixes": [
+    "Arize-ai/openinference#4666"
    ]
   },
   {
@@ -1056,12 +1068,24 @@
    ]
   },
   {
+   "key": "pylint-dev/pylint#11965",
+   "url": "https://github.com/pylint-dev/pylint/pull/11965",
+   "title": "Fix a crash in attribute-defined-outside-init when a metaclass lookup fails",
+   "created": "2026-12-10",
+   "state": "OPEN",
+   "draft": false,
+   "merged": "",
+   "fixes": [
+    "pylint-dev/pylint#11964"
+   ]
+  },
+  {
    "key": "pymc-devs/pymc#8698",
    "url": "https://github.com/pymc-devs/pymc/pull/8698",
    "title": "Fix xarray DataArray coord unwrapping in Model.set_dim",
    "created": "2026-12-04",
    "state": "OPEN",
-   "draft": true,
+   "draft": false,
    "merged": "",
    "fixes": [
     "pymc-devs/pymc#8697"
@@ -1116,6 +1140,18 @@
    ]
   },
   {
+   "key": "python-visualization/folium#2403",
+   "url": "https://github.com/python-visualization/folium/pull/2403",
+   "title": "Fix Search on GeoJson whose first feature has null properties",
+   "created": "2026-12-10",
+   "state": "OPEN",
+   "draft": false,
+   "merged": "",
+   "fixes": [
+    "python-visualization/folium#2402"
+   ]
+  },
+  {
    "key": "qdrant/qdrant-client#1660",
    "url": "https://github.com/qdrant/qdrant-client/pull/1660",
    "title": "fix(local): reject unknown vector names in search matrix using",
@@ -1162,6 +1198,30 @@
    ]
   },
   {
+   "key": "tensorly/tensorly#737",
+   "url": "https://github.com/tensorly/tensorly/pull/737",
+   "title": "Conjugate the Gram matrix and error in constrained CP for complex tensors",
+   "created": "2026-12-10",
+   "state": "OPEN",
+   "draft": false,
+   "merged": "",
+   "fixes": [
+    "tensorly/tensorly#736"
+   ]
+  },
+  {
+   "key": "tensorly/tensorly#739",
+   "url": "https://github.com/tensorly/tensorly/pull/739",
+   "title": "Pad SVD init of CP factors to the rank when the SVD returns fewer columns",
+   "created": "2026-12-10",
+   "state": "OPEN",
+   "draft": false,
+   "merged": "",
+   "fixes": [
+    "tensorly/tensorly#738"
+   ]
+  },
+  {
    "key": "unionai-oss/pandera#2670",
    "url": "https://github.com/unionai-oss/pandera/pull/2670",
    "title": "fix(pyspark): return False from Decimal.check for a non-decimal dtype",
@@ -1171,6 +1231,30 @@
    "merged": "",
    "fixes": [
     "unionai-oss/pandera#2669"
+   ]
+  },
+  {
+   "key": "unionai-oss/pandera#2745",
+   "url": "https://github.com/unionai-oss/pandera/pull/2745",
+   "title": "fix(inference): keep integer bounds exact in inferred xarray schemas",
+   "created": "2026-12-10",
+   "state": "OPEN",
+   "draft": false,
+   "merged": "",
+   "fixes": [
+    "unionai-oss/pandera#2744"
+   ]
+  },
+  {
+   "key": "unionai-oss/pandera#2749",
+   "url": "https://github.com/unionai-oss/pandera/pull/2749",
+   "title": "fix(io): fall back to GeneratedModel for keyword schema names in model scripts",
+   "created": "2026-12-10",
+   "state": "OPEN",
+   "draft": false,
+   "merged": "",
+   "fixes": [
+    "unionai-oss/pandera#2748"
    ]
   },
   {
@@ -1234,6 +1318,14 @@
    "created": "2026-12-08",
    "state": "CLOSED",
    "reason": "COMPLETED"
+  },
+  {
+   "key": "Arize-ai/openinference#4666",
+   "url": "https://github.com/Arize-ai/openinference/issues/4666",
+   "title": "[bug] together: stream close() does not record a failing close on the span",
+   "created": "2026-12-10",
+   "state": "OPEN",
+   "reason": null
   },
   {
    "key": "PyCQA/docformatter#423",
@@ -1868,6 +1960,14 @@
    "reason": null
   },
   {
+   "key": "pylint-dev/pylint#11964",
+   "url": "https://github.com/pylint-dev/pylint/issues/11964",
+   "title": "Crash in attribute-defined-outside-init when a metaclass unpacks an unresolvable name into `setUp`",
+   "created": "2026-12-10",
+   "state": "OPEN",
+   "reason": null
+  },
+  {
    "key": "pymc-devs/pymc#8697",
    "url": "https://github.com/pymc-devs/pymc/issues/8697",
    "title": "BUG: `Model.set_dim` stores xarray DataArray coord values as a tuple of 0-d DataArrays",
@@ -1908,6 +2008,14 @@
    "reason": null
   },
   {
+   "key": "python-visualization/folium#2402",
+   "url": "https://github.com/python-visualization/folium/issues/2402",
+   "title": "Search plugin crashes on a GeoJson whose first feature has null properties",
+   "created": "2026-12-10",
+   "state": "OPEN",
+   "reason": null
+  },
+  {
    "key": "pytorch/rl#4829",
    "url": "https://github.com/pytorch/rl/issues/4829",
    "title": "[BUG] Collector.async_shutdown() raises \"cannot join current thread\" when called from the collector's own thread",
@@ -1920,6 +2028,22 @@
    "url": "https://github.com/pytorch/rl/issues/4832",
    "title": "[BUG] DreamerActorLoss.lambda_target returns one-step targets instead of the TD(lambda) recursion",
    "created": "2026-12-08",
+   "state": "OPEN",
+   "reason": null
+  },
+  {
+   "key": "pytorch/rl#4837",
+   "url": "https://github.com/pytorch/rl/issues/4837",
+   "title": "[BUG] OpenXExperienceReplay(streaming=True) never samples the last slice window",
+   "created": "2026-12-10",
+   "state": "OPEN",
+   "reason": null
+  },
+  {
+   "key": "pytorch/rl#4840",
+   "url": "https://github.com/pytorch/rl/issues/4840",
+   "title": "[BUG] MultiCategorical.to_one_hot raises RuntimeError for int32 samples",
+   "created": "2026-12-10",
    "state": "OPEN",
    "reason": null
   },
@@ -1956,6 +2080,22 @@
    "reason": "COMPLETED"
   },
   {
+   "key": "tensorly/tensorly#736",
+   "url": "https://github.com/tensorly/tensorly/issues/736",
+   "title": "constrained_parafac returns wrong factors and errors for complex tensors",
+   "created": "2026-12-10",
+   "state": "OPEN",
+   "reason": null
+  },
+  {
+   "key": "tensorly/tensorly#738",
+   "url": "https://github.com/tensorly/tensorly/issues/738",
+   "title": "parafac with SVD init raises ValueError when the rank and one mode both exceed the product of the other modes",
+   "created": "2026-12-10",
+   "state": "OPEN",
+   "reason": null
+  },
+  {
    "key": "unionai-oss/pandera#2639",
    "url": "https://github.com/unionai-oss/pandera/issues/2639",
    "title": "Tuple `Index` name comes back as a list from `from_json`, so the reloaded schema rejects valid data",
@@ -1976,6 +2116,22 @@
    "url": "https://github.com/unionai-oss/pandera/issues/2669",
    "title": "pyspark: validating a StringType column against a DecimalType schema column raises AssertionError instead of a SchemaError",
    "created": "2026-11-13",
+   "state": "OPEN",
+   "reason": null
+  },
+  {
+   "key": "unionai-oss/pandera#2744",
+   "url": "https://github.com/unionai-oss/pandera/issues/2744",
+   "title": "xarray `infer_schema` rounds int64 min/max bounds above 2**53 and accepts out-of-range values",
+   "created": "2026-12-10",
+   "state": "OPEN",
+   "reason": null
+  },
+  {
+   "key": "unionai-oss/pandera#2748",
+   "url": "https://github.com/unionai-oss/pandera/issues/2748",
+   "title": "`to_script(script_type=\"model\")` raises or returns invalid Python when the schema name is a keyword",
+   "created": "2026-12-10",
    "state": "OPEN",
    "reason": null
   },
