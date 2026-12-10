@@ -164,9 +164,9 @@
    "url": "https://github.com/Arize-ai/openinference/pull/4634",
    "title": "fix(groq): record exception and set ERROR status when stream close() raises",
    "created": "2026-12-08",
-   "state": "OPEN",
+   "state": "MERGED",
    "draft": false,
-   "merged": "",
+   "merged": "2026-12-09",
    "fixes": [
     "Arize-ai/openinference#4633"
    ]
@@ -472,9 +472,9 @@
    "url": "https://github.com/apache/iceberg-python/pull/4620",
    "title": "Raise for an explicit snapshot_id=0 in inspect.files() on a table without snapshots",
    "created": "2026-12-04",
-   "state": "OPEN",
+   "state": "MERGED",
    "draft": false,
-   "merged": "",
+   "merged": "2026-12-09",
    "fixes": [
     "apache/iceberg-python#4619"
    ]
@@ -844,9 +844,9 @@
    "url": "https://github.com/fsspec/s3fs/pull/1107",
    "title": "Cancel pending part uploads when a parallel upload fails",
    "created": "2026-12-05",
-   "state": "OPEN",
+   "state": "MERGED",
    "draft": false,
-   "merged": "",
+   "merged": "2026-12-09",
    "fixes": [
     "fsspec/s3fs#1106"
    ]
@@ -1232,8 +1232,8 @@
    "url": "https://github.com/Arize-ai/openinference/issues/4633",
    "title": "[bug] groq: stream close()/aclose() does not record a failing close on the span",
    "created": "2026-12-08",
-   "state": "OPEN",
-   "reason": null
+   "state": "CLOSED",
+   "reason": "COMPLETED"
   },
   {
    "key": "PyCQA/docformatter#423",
@@ -1400,8 +1400,8 @@
    "url": "https://github.com/apache/iceberg-python/issues/4619",
    "title": "inspect.files(snapshot_id=0) returns a table instead of raising on a table with no snapshots",
    "created": "2026-12-04",
-   "state": "OPEN",
-   "reason": null
+   "state": "CLOSED",
+   "reason": "COMPLETED"
   },
   {
    "key": "areal-project/AReaL#1972",
@@ -1656,8 +1656,8 @@
    "url": "https://github.com/fsspec/s3fs/issues/1106",
    "title": "put_file leaves sibling upload_part requests running after a part fails and the upload is aborted",
    "created": "2026-12-05",
-   "state": "OPEN",
-   "reason": null
+   "state": "CLOSED",
+   "reason": "COMPLETED"
   },
   {
    "key": "hgrecco/pint#2559",
