@@ -184,6 +184,18 @@
    ]
   },
   {
+   "key": "Arize-ai/openinference#4670",
+   "url": "https://github.com/Arize-ai/openinference/pull/4670",
+   "title": "fix(mistralai): record exception and set ERROR status when stream close() raises",
+   "created": "2026-12-11",
+   "state": "OPEN",
+   "draft": false,
+   "merged": "",
+   "fixes": [
+    "Arize-ai/openinference#4669"
+   ]
+  },
+  {
    "key": "ModelEarth/projects#29",
    "url": "https://github.com/ModelEarth/projects/pull/29",
    "title": "Expand repository tracking from 12 to 34 repositories",
@@ -453,6 +465,18 @@
    "merged": "2026-11-17",
    "fixes": [
     "apache/arrow-nanoarrow#1022"
+   ]
+  },
+  {
+   "key": "apache/arrow-nanoarrow#1074",
+   "url": "https://github.com/apache/arrow-nanoarrow/pull/1074",
+   "title": "fix: check buffer sizes before appending empty values",
+   "created": "2026-12-11",
+   "state": "OPEN",
+   "draft": false,
+   "merged": "",
+   "fixes": [
+    "apache/arrow-nanoarrow#1073"
    ]
   },
   {
@@ -837,6 +861,18 @@
    "merged": "",
    "fixes": [
     "fsspec/filesystem_spec#2592"
+   ]
+  },
+  {
+   "key": "fsspec/filesystem_spec#2611",
+   "url": "https://github.com/fsspec/filesystem_spec/pull/2611",
+   "title": "Strip protocol from WebHDFS mv destination",
+   "created": "2026-12-11",
+   "state": "OPEN",
+   "draft": false,
+   "merged": "",
+   "fixes": [
+    "fsspec/filesystem_spec#2610"
    ]
   },
   {
@@ -1226,9 +1262,9 @@
    "url": "https://github.com/unionai-oss/pandera/pull/2670",
    "title": "fix(pyspark): return False from Decimal.check for a non-decimal dtype",
    "created": "2026-11-13",
-   "state": "OPEN",
+   "state": "MERGED",
    "draft": false,
-   "merged": "",
+   "merged": "2026-12-11",
    "fixes": [
     "unionai-oss/pandera#2669"
    ]
@@ -1324,6 +1360,14 @@
    "url": "https://github.com/Arize-ai/openinference/issues/4666",
    "title": "[bug] together: stream close() does not record a failing close on the span",
    "created": "2026-12-10",
+   "state": "OPEN",
+   "reason": null
+  },
+  {
+   "key": "Arize-ai/openinference#4669",
+   "url": "https://github.com/Arize-ai/openinference/issues/4669",
+   "title": "[bug] mistralai: exception from stream close() is not recorded on the span",
+   "created": "2026-12-11",
    "state": "OPEN",
    "reason": null
   },
@@ -1462,6 +1506,14 @@
    "created": "2026-11-17",
    "state": "CLOSED",
    "reason": "COMPLETED"
+  },
+  {
+   "key": "apache/arrow-nanoarrow#1073",
+   "url": "https://github.com/apache/arrow-nanoarrow/issues/1073",
+   "title": "ArrowArrayAppendEmpty() overflows buffer size computation for large n",
+   "created": "2026-12-11",
+   "state": "OPEN",
+   "reason": null
   },
   {
    "key": "apache/arrow-rs#12290",
@@ -1732,6 +1784,14 @@
    "url": "https://github.com/fsspec/filesystem_spec/issues/2592",
    "title": "DirFileSystem: \"..\" root guard is skipped for ArrowFSWrapper over pyarrow's LocalFileSystem",
    "created": "2026-12-08",
+   "state": "OPEN",
+   "reason": null
+  },
+  {
+   "key": "fsspec/filesystem_spec#2610",
+   "url": "https://github.com/fsspec/filesystem_spec/issues/2610",
+   "title": "WebHDFS: `mv` and `copy` fail when the destination is a `webhdfs://` URL",
+   "created": "2026-12-11",
    "state": "OPEN",
    "reason": null
   },
@@ -2036,8 +2096,8 @@
    "url": "https://github.com/pytorch/rl/issues/4837",
    "title": "[BUG] OpenXExperienceReplay(streaming=True) never samples the last slice window",
    "created": "2026-12-10",
-   "state": "OPEN",
-   "reason": null
+   "state": "CLOSED",
+   "reason": "COMPLETED"
   },
   {
    "key": "pytorch/rl#4840",
@@ -2116,8 +2176,8 @@
    "url": "https://github.com/unionai-oss/pandera/issues/2669",
    "title": "pyspark: validating a StringType column against a DecimalType schema column raises AssertionError instead of a SchemaError",
    "created": "2026-11-13",
-   "state": "OPEN",
-   "reason": null
+   "state": "CLOSED",
+   "reason": "COMPLETED"
   },
   {
    "key": "unionai-oss/pandera#2744",
