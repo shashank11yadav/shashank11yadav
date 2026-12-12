@@ -58,7 +58,7 @@
    "about": "Get your documents ready for gen AI"
   },
   "docling-project/docling-core": {
-   "stars": "307",
+   "stars": "308",
    "about": "Docling core data types and transformations"
   },
   "executablebooks/markdown-it-py": {
@@ -193,6 +193,42 @@
    "merged": "",
    "fixes": [
     "Arize-ai/openinference#4669"
+   ]
+  },
+  {
+   "key": "Arize-ai/openinference#4674",
+   "url": "https://github.com/Arize-ai/openinference/pull/4674",
+   "title": "fix(portkey): record exception and set ERROR status when stream close() raises",
+   "created": "2026-12-11",
+   "state": "OPEN",
+   "draft": false,
+   "merged": "",
+   "fixes": [
+    "Arize-ai/openinference#4673"
+   ]
+  },
+  {
+   "key": "Arize-ai/openinference#4676",
+   "url": "https://github.com/Arize-ai/openinference/pull/4676",
+   "title": "fix(cohere): record stream close failures on the span",
+   "created": "2026-12-12",
+   "state": "OPEN",
+   "draft": false,
+   "merged": "",
+   "fixes": [
+    "Arize-ai/openinference#4675"
+   ]
+  },
+  {
+   "key": "Arize-ai/openinference#4679",
+   "url": "https://github.com/Arize-ai/openinference/pull/4679",
+   "title": "fix(langchain): stringify nested non-string dict keys in input and output values",
+   "created": "2026-12-12",
+   "state": "OPEN",
+   "draft": false,
+   "merged": "",
+   "fixes": [
+    "Arize-ai/openinference#4678"
    ]
   },
   {
@@ -388,9 +424,9 @@
    "url": "https://github.com/PyCQA/docformatter/pull/443",
    "title": "fix: report non-integer wrap and tab-width values in config files",
    "created": "2026-12-08",
-   "state": "OPEN",
+   "state": "MERGED",
    "draft": false,
-   "merged": "",
+   "merged": "2026-12-12",
    "fixes": [
     "PyCQA/docformatter#442"
    ]
@@ -472,11 +508,23 @@
    "url": "https://github.com/apache/arrow-nanoarrow/pull/1074",
    "title": "fix: check buffer sizes before appending empty values",
    "created": "2026-12-11",
+   "state": "MERGED",
+   "draft": false,
+   "merged": "2026-12-11",
+   "fixes": [
+    "apache/arrow-nanoarrow#1073"
+   ]
+  },
+  {
+   "key": "apache/arrow-nanoarrow#1076",
+   "url": "https://github.com/apache/arrow-nanoarrow/pull/1076",
+   "title": "fix: return an error from ArrowArrayReserve() when buffer sizes overflow",
+   "created": "2026-12-12",
    "state": "OPEN",
    "draft": false,
    "merged": "",
    "fixes": [
-    "apache/arrow-nanoarrow#1073"
+    "apache/arrow-nanoarrow#1075"
    ]
   },
   {
@@ -513,6 +561,18 @@
    "merged": "2026-12-09",
    "fixes": [
     "apache/iceberg-python#4619"
+   ]
+  },
+  {
+   "key": "apache/iceberg-python#4733",
+   "url": "https://github.com/apache/iceberg-python/pull/4733",
+   "title": "Check set_default_value against pending column updates",
+   "created": "2026-12-11",
+   "state": "MERGED",
+   "draft": false,
+   "merged": "2026-12-11",
+   "fixes": [
+    "apache/iceberg-python#4732"
    ]
   },
   {
@@ -609,6 +669,18 @@
    "merged": "",
    "fixes": [
     "confident-ai/deepeval#3959"
+   ]
+  },
+  {
+   "key": "confident-ai/deepeval#4061",
+   "url": "https://github.com/confident-ai/deepeval/pull/4061",
+   "title": "fix(metrics): pair same-name tool calls by position in reason",
+   "created": "2026-12-11",
+   "state": "OPEN",
+   "draft": false,
+   "merged": "",
+   "fixes": [
+    "confident-ai/deepeval#4060"
    ]
   },
   {
@@ -876,6 +948,30 @@
    ]
   },
   {
+   "key": "fsspec/filesystem_spec#2615",
+   "url": "https://github.com/fsspec/filesystem_spec/pull/2615",
+   "title": "Strip the protocol in SFTPFileSystem.rm_file",
+   "created": "2026-12-11",
+   "state": "OPEN",
+   "draft": false,
+   "merged": "",
+   "fixes": [
+    "fsspec/filesystem_spec#2614"
+   ]
+  },
+  {
+   "key": "fsspec/filesystem_spec#2617",
+   "url": "https://github.com/fsspec/filesystem_spec/pull/2617",
+   "title": "Strip protocol from SMB paths before building UNC paths",
+   "created": "2026-12-12",
+   "state": "OPEN",
+   "draft": false,
+   "merged": "",
+   "fixes": [
+    "fsspec/filesystem_spec#2616"
+   ]
+  },
+  {
    "key": "fsspec/s3fs#1105",
    "url": "https://github.com/fsspec/s3fs/pull/1105",
    "title": "Reject versioned destinations in pipe_file",
@@ -897,6 +993,30 @@
    "merged": "2026-12-09",
    "fixes": [
     "fsspec/s3fs#1106"
+   ]
+  },
+  {
+   "key": "fsspec/s3fs#1122",
+   "url": "https://github.com/fsspec/s3fs/pull/1122",
+   "title": "Abort the multipart upload when a multipart copy fails",
+   "created": "2026-12-11",
+   "state": "OPEN",
+   "draft": false,
+   "merged": "",
+   "fixes": [
+    "fsspec/s3fs#1121"
+   ]
+  },
+  {
+   "key": "fsspec/s3fs#1124",
+   "url": "https://github.com/fsspec/s3fs/pull/1124",
+   "title": "Keep managed copies within the 10000 part limit",
+   "created": "2026-12-12",
+   "state": "OPEN",
+   "draft": false,
+   "merged": "",
+   "fixes": [
+    "fsspec/s3fs#1123"
    ]
   },
   {
@@ -933,6 +1053,18 @@
    "merged": "",
    "fixes": [
     "hgrecco/pint#2596"
+   ]
+  },
+  {
+   "key": "hgrecco/pint#2618",
+   "url": "https://github.com/hgrecco/pint/pull/2618",
+   "title": "Fix np.prod and np.nanprod with a Quantity initial",
+   "created": "2026-12-11",
+   "state": "OPEN",
+   "draft": false,
+   "merged": "",
+   "fixes": [
+    "hgrecco/pint#2617"
    ]
   },
   {
@@ -1096,9 +1228,9 @@
    "url": "https://github.com/pylint-dev/pylint/pull/11938",
    "title": "Fix false negative for deprecated unittest loader functions",
    "created": "2026-12-07",
-   "state": "OPEN",
+   "state": "MERGED",
    "draft": false,
-   "merged": "",
+   "merged": "2026-12-11",
    "fixes": [
     "pylint-dev/pylint#11937"
    ]
@@ -1258,6 +1390,18 @@
    ]
   },
   {
+   "key": "tensorly/tensorly#741",
+   "url": "https://github.com/tensorly/tensorly/pull/741",
+   "title": "Accept (weights, factors) tuples in cp_permute_factors",
+   "created": "2026-12-11",
+   "state": "OPEN",
+   "draft": false,
+   "merged": "",
+   "fixes": [
+    "tensorly/tensorly#740"
+   ]
+  },
+  {
    "key": "unionai-oss/pandera#2670",
    "url": "https://github.com/unionai-oss/pandera/pull/2670",
    "title": "fix(pyspark): return False from Decimal.check for a non-decimal dtype",
@@ -1328,6 +1472,18 @@
    "fixes": [
     "vega/altair#4247"
    ]
+  },
+  {
+   "key": "vega/altair#4277",
+   "url": "https://github.com/vega/altair/pull/4277",
+   "title": "fix: raise for unknown facet row/column field on DataFrame data",
+   "created": "2026-12-12",
+   "state": "OPEN",
+   "draft": false,
+   "merged": "",
+   "fixes": [
+    "vega/altair#4276"
+   ]
   }
  ],
  "issues": [
@@ -1372,6 +1528,30 @@
    "reason": null
   },
   {
+   "key": "Arize-ai/openinference#4673",
+   "url": "https://github.com/Arize-ai/openinference/issues/4673",
+   "title": "[bug] portkey: an exception from stream close() is not recorded and the span gets no ERROR status",
+   "created": "2026-12-11",
+   "state": "OPEN",
+   "reason": null
+  },
+  {
+   "key": "Arize-ai/openinference#4675",
+   "url": "https://github.com/Arize-ai/openinference/issues/4675",
+   "title": "fix(cohere): stream close()/aclose() does not record a failing close on the span",
+   "created": "2026-12-12",
+   "state": "OPEN",
+   "reason": null
+  },
+  {
+   "key": "Arize-ai/openinference#4678",
+   "url": "https://github.com/Arize-ai/openinference/issues/4678",
+   "title": "[bug] langchain: input.value and output.value are dropped when a nested dict has a non-string key",
+   "created": "2026-12-12",
+   "state": "OPEN",
+   "reason": null
+  },
+  {
    "key": "PyCQA/docformatter#423",
    "url": "https://github.com/PyCQA/docformatter/issues/423",
    "title": "fix: `-h`/`--help` after `--` prints help instead of being treated as a file name",
@@ -1408,8 +1588,8 @@
    "url": "https://github.com/PyCQA/docformatter/issues/442",
    "title": "fix: invalid integer in setup.cfg `wrap-summaries` gives a ValueError traceback instead of a parser error",
    "created": "2026-12-08",
-   "state": "OPEN",
-   "reason": null
+   "state": "CLOSED",
+   "reason": "COMPLETED"
   },
   {
    "key": "Unstructured-IO/unstructured#4670",
@@ -1512,6 +1692,14 @@
    "url": "https://github.com/apache/arrow-nanoarrow/issues/1073",
    "title": "ArrowArrayAppendEmpty() overflows buffer size computation for large n",
    "created": "2026-12-11",
+   "state": "CLOSED",
+   "reason": "COMPLETED"
+  },
+  {
+   "key": "apache/arrow-nanoarrow#1075",
+   "url": "https://github.com/apache/arrow-nanoarrow/issues/1075",
+   "title": "ArrowArrayReserve() returns NANOARROW_OK without reserving anything for 2^58 int64 elements",
+   "created": "2026-12-12",
    "state": "OPEN",
    "reason": null
   },
@@ -1544,6 +1732,14 @@
    "url": "https://github.com/apache/iceberg-python/issues/4619",
    "title": "inspect.files(snapshot_id=0) returns a table instead of raising on a table with no snapshots",
    "created": "2026-12-04",
+   "state": "CLOSED",
+   "reason": "COMPLETED"
+  },
+  {
+   "key": "apache/iceberg-python#4732",
+   "url": "https://github.com/apache/iceberg-python/issues/4732",
+   "title": "Schema update: set_default_value ignores a pending make_column_optional on the same column",
+   "created": "2026-12-11",
    "state": "CLOSED",
    "reason": "COMPLETED"
   },
@@ -1608,6 +1804,14 @@
    "url": "https://github.com/confident-ai/deepeval/issues/3959",
    "title": "LocalModel always sends temperature=0.0, so servers that reject it return 400",
    "created": "2026-12-06",
+   "state": "OPEN",
+   "reason": null
+  },
+  {
+   "key": "confident-ai/deepeval#4060",
+   "url": "https://github.com/confident-ai/deepeval/issues/4060",
+   "title": "Tool Correctness reason reports \"different input parameters\" when FUNCTION and MCP calls share a name",
+   "created": "2026-12-11",
    "state": "OPEN",
    "reason": null
   },
@@ -1796,6 +2000,22 @@
    "reason": null
   },
   {
+   "key": "fsspec/filesystem_spec#2614",
+   "url": "https://github.com/fsspec/filesystem_spec/issues/2614",
+   "title": "SFTP: `rm_file` with a full `sftp://` URL raises FileNotFoundError and leaves the file",
+   "created": "2026-12-11",
+   "state": "OPEN",
+   "reason": null
+  },
+  {
+   "key": "fsspec/filesystem_spec#2616",
+   "url": "https://github.com/fsspec/filesystem_spec/issues/2616",
+   "title": "SMB: `mv`, `rm_file` and `info` build wrong UNC paths from `smb://` URLs",
+   "created": "2026-12-12",
+   "state": "OPEN",
+   "reason": null
+  },
+  {
    "key": "fsspec/s3fs#1104",
    "url": "https://github.com/fsspec/s3fs/issues/1104",
    "title": "pipe_file silently ignores ?versionId in the destination and writes a new version",
@@ -1810,6 +2030,22 @@
    "created": "2026-12-05",
    "state": "CLOSED",
    "reason": "COMPLETED"
+  },
+  {
+   "key": "fsspec/s3fs#1121",
+   "url": "https://github.com/fsspec/s3fs/issues/1121",
+   "title": "Failed multipart copy leaves the multipart upload behind",
+   "created": "2026-12-11",
+   "state": "OPEN",
+   "reason": null
+  },
+  {
+   "key": "fsspec/s3fs#1123",
+   "url": "https://github.com/fsspec/s3fs/issues/1123",
+   "title": "cp_file fails on objects larger than about 488 GiB (more than 10000 parts)",
+   "created": "2026-12-12",
+   "state": "OPEN",
+   "reason": null
   },
   {
    "key": "hgrecco/pint#2559",
@@ -1832,6 +2068,14 @@
    "url": "https://github.com/hgrecco/pint/issues/2596",
    "title": "`ureg.wraps` raises TypeError for functions with defaulted positional-only parameters",
    "created": "2026-12-01",
+   "state": "OPEN",
+   "reason": null
+  },
+  {
+   "key": "hgrecco/pint#2617",
+   "url": "https://github.com/hgrecco/pint/issues/2617",
+   "title": "`np.prod` / `np.nanprod` raise `ValueError` when `initial` is a Quantity with dimensions",
+   "created": "2026-12-11",
    "state": "OPEN",
    "reason": null
   },
@@ -2016,8 +2260,8 @@
    "url": "https://github.com/pylint-dev/pylint/issues/11937",
    "title": "`deprecated-method` is not emitted for `unittest.makeSuite()`",
    "created": "2026-12-07",
-   "state": "OPEN",
-   "reason": null
+   "state": "CLOSED",
+   "reason": "COMPLETED"
   },
   {
    "key": "pylint-dev/pylint#11964",
@@ -2156,6 +2400,14 @@
    "reason": null
   },
   {
+   "key": "tensorly/tensorly#740",
+   "url": "https://github.com/tensorly/tensorly/issues/740",
+   "title": "`cp_permute_factors` raises AttributeError for a `(weights, factors)` tuple",
+   "created": "2026-12-11",
+   "state": "OPEN",
+   "reason": null
+  },
+  {
    "key": "unionai-oss/pandera#2639",
    "url": "https://github.com/unionai-oss/pandera/issues/2639",
    "title": "Tuple `Index` name comes back as a list from `from_json`, so the reloaded schema rejects valid data",
@@ -2216,6 +2468,14 @@
    "url": "https://github.com/vega/altair/issues/4247",
    "title": "`Chart.display(...)` raises `AttributeError: 'NoneType' object has no attribute 'copy'` when the renderer is enabled with `embed_options=None`",
    "created": "2026-11-29",
+   "state": "OPEN",
+   "reason": null
+  },
+  {
+   "key": "vega/altair#4276",
+   "url": "https://github.com/vega/altair/issues/4276",
+   "title": "Chart.facet(row=\"c\") / facet(column=\"c\") accept a column that doesn't exist; encode(x=\"c\") and facet(\"c\") raise",
+   "created": "2026-12-12",
    "state": "OPEN",
    "reason": null
   }
