@@ -232,6 +232,18 @@
    ]
   },
   {
+   "key": "Arize-ai/openinference#4683",
+   "url": "https://github.com/Arize-ai/openinference/pull/4683",
+   "title": "fix(instrumentation): map parameterized base64 data URIs to GenAI blob parts",
+   "created": "2026-12-12",
+   "state": "OPEN",
+   "draft": false,
+   "merged": "",
+   "fixes": [
+    "Arize-ai/openinference#4682"
+   ]
+  },
+  {
    "key": "ModelEarth/projects#29",
    "url": "https://github.com/ModelEarth/projects/pull/29",
    "title": "Expand repository tracking from 12 to 34 repositories",
@@ -576,6 +588,18 @@
    ]
   },
   {
+   "key": "apache/iceberg-python#4749",
+   "url": "https://github.com/apache/iceberg-python/pull/4749",
+   "title": "Core: Reject updating a column under a deleted ancestor",
+   "created": "2026-12-12",
+   "state": "OPEN",
+   "draft": false,
+   "merged": "",
+   "fixes": [
+    "apache/iceberg-python#4748"
+   ]
+  },
+  {
    "key": "areal-project/AReaL#1973",
    "url": "https://github.com/areal-project/AReaL/pull/1973",
    "title": "fix(engine): recognize SGLang multimodal context overflow 400",
@@ -681,6 +705,18 @@
    "merged": "",
    "fixes": [
     "confident-ai/deepeval#4060"
+   ]
+  },
+  {
+   "key": "confident-ai/deepeval#4085",
+   "url": "https://github.com/confident-ai/deepeval/pull/4085",
+   "title": "fix(crewai): keep async tool functions async",
+   "created": "2026-12-12",
+   "state": "OPEN",
+   "draft": false,
+   "merged": "",
+   "fixes": [
+    "confident-ai/deepeval#4084"
    ]
   },
   {
@@ -969,6 +1005,30 @@
    "merged": "",
    "fixes": [
     "fsspec/filesystem_spec#2616"
+   ]
+  },
+  {
+   "key": "fsspec/filesystem_spec#2623",
+   "url": "https://github.com/fsspec/filesystem_spec/pull/2623",
+   "title": "Raise when WebHDFS mkdir reports failure",
+   "created": "2026-12-12",
+   "state": "OPEN",
+   "draft": false,
+   "merged": "",
+   "fixes": [
+    "fsspec/filesystem_spec#2622"
+   ]
+  },
+  {
+   "key": "fsspec/filesystem_spec#2625",
+   "url": "https://github.com/fsspec/filesystem_spec/pull/2625",
+   "title": "Raise FileExistsError when SFTPFileSystem.makedirs targets a file",
+   "created": "2026-12-12",
+   "state": "OPEN",
+   "draft": false,
+   "merged": "",
+   "fixes": [
+    "fsspec/filesystem_spec#2624"
    ]
   },
   {
@@ -1438,6 +1498,30 @@
    ]
   },
   {
+   "key": "unionai-oss/pandera#2765",
+   "url": "https://github.com/unionai-oss/pandera/pull/2765",
+   "title": "fix(polars): preserve drop_invalid_rows in update_columns",
+   "created": "2026-12-12",
+   "state": "OPEN",
+   "draft": false,
+   "merged": "",
+   "fixes": [
+    "unionai-oss/pandera#2764"
+   ]
+  },
+  {
+   "key": "unionai-oss/pandera#2767",
+   "url": "https://github.com/unionai-oss/pandera/pull/2767",
+   "title": "fix(pandas): count NA output as failed in dataframe-level checks with ignore_na=False",
+   "created": "2026-12-12",
+   "state": "OPEN",
+   "draft": false,
+   "merged": "",
+   "fixes": [
+    "unionai-oss/pandera#2766"
+   ]
+  },
+  {
    "key": "vega/altair#4233",
    "url": "https://github.com/vega/altair/pull/4233",
    "title": "fix: Convert inf in nullable Float32/Float64 columns to null",
@@ -1547,6 +1631,14 @@
    "key": "Arize-ai/openinference#4678",
    "url": "https://github.com/Arize-ai/openinference/issues/4678",
    "title": "[bug] langchain: input.value and output.value are dropped when a nested dict has a non-string key",
+   "created": "2026-12-12",
+   "state": "OPEN",
+   "reason": null
+  },
+  {
+   "key": "Arize-ai/openinference#4682",
+   "url": "https://github.com/Arize-ai/openinference/issues/4682",
+   "title": "[bug] GenAI semconv conversion emits a `uri` part for base64 data URIs with media-type parameters",
    "created": "2026-12-12",
    "state": "OPEN",
    "reason": null
@@ -1744,6 +1836,14 @@
    "reason": "COMPLETED"
   },
   {
+   "key": "apache/iceberg-python#4748",
+   "url": "https://github.com/apache/iceberg-python/issues/4748",
+   "title": "UpdateSchema.update_column silently drops a change to a column under a deleted ancestor instead of raising",
+   "created": "2026-12-12",
+   "state": "OPEN",
+   "reason": null
+  },
+  {
    "key": "areal-project/AReaL#1972",
    "url": "https://github.com/areal-project/AReaL/issues/1972",
    "title": "[BUG] SGLangBackend.is_generation_rejection misses SGLang's multimodal \"prompt is too long\" 400",
@@ -1812,6 +1912,14 @@
    "url": "https://github.com/confident-ai/deepeval/issues/4060",
    "title": "Tool Correctness reason reports \"different input parameters\" when FUNCTION and MCP calls share a name",
    "created": "2026-12-11",
+   "state": "OPEN",
+   "reason": null
+  },
+  {
+   "key": "confident-ai/deepeval#4084",
+   "url": "https://github.com/confident-ai/deepeval/issues/4084",
+   "title": "fix(crewai): `tool` decorator turns async tools into sync wrappers that return an un-awaited coroutine",
+   "created": "2026-12-12",
    "state": "OPEN",
    "reason": null
   },
@@ -2011,6 +2119,22 @@
    "key": "fsspec/filesystem_spec#2616",
    "url": "https://github.com/fsspec/filesystem_spec/issues/2616",
    "title": "SMB: `mv`, `rm_file` and `info` build wrong UNC paths from `smb://` URLs",
+   "created": "2026-12-12",
+   "state": "OPEN",
+   "reason": null
+  },
+  {
+   "key": "fsspec/filesystem_spec#2622",
+   "url": "https://github.com/fsspec/filesystem_spec/issues/2622",
+   "title": "WebHDFSFileSystem.mkdir ignores the `boolean` result of MKDIRS",
+   "created": "2026-12-12",
+   "state": "OPEN",
+   "reason": null
+  },
+  {
+   "key": "fsspec/filesystem_spec#2624",
+   "url": "https://github.com/fsspec/filesystem_spec/issues/2624",
+   "title": "SFTPFileSystem.makedirs(exist_ok=True) silently succeeds when the path is an existing file",
    "created": "2026-12-12",
    "state": "OPEN",
    "reason": null
@@ -2444,6 +2568,22 @@
    "url": "https://github.com/unionai-oss/pandera/issues/2748",
    "title": "`to_script(script_type=\"model\")` raises or returns invalid Python when the schema name is a keyword",
    "created": "2026-12-10",
+   "state": "OPEN",
+   "reason": null
+  },
+  {
+   "key": "unionai-oss/pandera#2764",
+   "url": "https://github.com/unionai-oss/pandera/issues/2764",
+   "title": "polars `Column.properties` omits `drop_invalid_rows`, so `update_columns` silently resets it",
+   "created": "2026-12-12",
+   "state": "OPEN",
+   "reason": null
+  },
+  {
+   "key": "unionai-oss/pandera#2766",
+   "url": "https://github.com/unionai-oss/pandera/issues/2766",
+   "title": "DataFrame-level check with ignore_na=False passes when only <NA> fails on a nullable dtype",
+   "created": "2026-12-12",
    "state": "OPEN",
    "reason": null
   },
