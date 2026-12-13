@@ -592,9 +592,9 @@
    "url": "https://github.com/apache/iceberg-python/pull/4749",
    "title": "Core: Reject updating a column under a deleted ancestor",
    "created": "2026-12-12",
-   "state": "OPEN",
+   "state": "MERGED",
    "draft": false,
-   "merged": "",
+   "merged": "2026-12-13",
    "fixes": [
     "apache/iceberg-python#4748"
    ]
@@ -1300,9 +1300,9 @@
    "url": "https://github.com/pylint-dev/pylint/pull/11965",
    "title": "Fix a crash in attribute-defined-outside-init when a metaclass lookup fails",
    "created": "2026-12-10",
-   "state": "OPEN",
+   "state": "MERGED",
    "draft": false,
-   "merged": "",
+   "merged": "2026-12-13",
    "fixes": [
     "pylint-dev/pylint#11964"
    ]
@@ -1840,8 +1840,8 @@
    "url": "https://github.com/apache/iceberg-python/issues/4748",
    "title": "UpdateSchema.update_column silently drops a change to a column under a deleted ancestor instead of raising",
    "created": "2026-12-12",
-   "state": "OPEN",
-   "reason": null
+   "state": "CLOSED",
+   "reason": "COMPLETED"
   },
   {
    "key": "areal-project/AReaL#1972",
@@ -2392,8 +2392,8 @@
    "url": "https://github.com/pylint-dev/pylint/issues/11964",
    "title": "Crash in attribute-defined-outside-init when a metaclass unpacks an unresolvable name into `setUp`",
    "created": "2026-12-10",
-   "state": "OPEN",
-   "reason": null
+   "state": "CLOSED",
+   "reason": "COMPLETED"
   },
   {
    "key": "pymc-devs/pymc#8697",
