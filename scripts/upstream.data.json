@@ -720,6 +720,18 @@
    ]
   },
   {
+   "key": "confident-ai/deepeval#4123",
+   "url": "https://github.com/confident-ai/deepeval/pull/4123",
+   "title": "fix(dataset): serialize update_golden body in JSON mode",
+   "created": "2026-12-14",
+   "state": "OPEN",
+   "draft": false,
+   "merged": "",
+   "fixes": [
+    "confident-ai/deepeval#4122"
+   ]
+  },
+  {
    "key": "cpburnz/python-pathspec#193",
    "url": "https://github.com/cpburnz/python-pathspec/pull/193",
    "title": "Treat a reversed bracket range as a literal in gitignore patterns",
@@ -1308,6 +1320,30 @@
    ]
   },
   {
+   "key": "pylint-dev/pylint#12023",
+   "url": "https://github.com/pylint-dev/pylint/pull/12023",
+   "title": "Fix a crash in not-async-context-manager when a metaclass lookup fails",
+   "created": "2026-12-14",
+   "state": "MERGED",
+   "draft": false,
+   "merged": "2026-12-15",
+   "fixes": [
+    "pylint-dev/pylint#12022"
+   ]
+  },
+  {
+   "key": "pylint-dev/pylint#12025",
+   "url": "https://github.com/pylint-dev/pylint/pull/12025",
+   "title": "Fix crash in bad-reversed-sequence when a metaclass attribute cannot be inferred",
+   "created": "2026-12-14",
+   "state": "MERGED",
+   "draft": false,
+   "merged": "2026-12-15",
+   "fixes": [
+    "pylint-dev/pylint#12024"
+   ]
+  },
+  {
    "key": "pymc-devs/pymc#8698",
    "url": "https://github.com/pymc-devs/pymc/pull/8698",
    "title": "Fix xarray DataArray coord unwrapping in Model.set_dim",
@@ -1454,9 +1490,9 @@
    "url": "https://github.com/tensorly/tensorly/pull/741",
    "title": "Accept (weights, factors) tuples in cp_permute_factors",
    "created": "2026-12-11",
-   "state": "OPEN",
+   "state": "MERGED",
    "draft": false,
-   "merged": "",
+   "merged": "2026-12-14",
    "fixes": [
     "tensorly/tensorly#740"
    ]
@@ -1920,6 +1956,14 @@
    "url": "https://github.com/confident-ai/deepeval/issues/4084",
    "title": "fix(crewai): `tool` decorator turns async tools into sync wrappers that return an un-awaited coroutine",
    "created": "2026-12-12",
+   "state": "OPEN",
+   "reason": null
+  },
+  {
+   "key": "confident-ai/deepeval#4122",
+   "url": "https://github.com/confident-ai/deepeval/issues/4122",
+   "title": "`EvaluationDataset.update_golden` raises TypeError when expected tool input parameters contain a date",
+   "created": "2026-12-14",
    "state": "OPEN",
    "reason": null
   },
@@ -2396,6 +2440,22 @@
    "reason": "COMPLETED"
   },
   {
+   "key": "pylint-dev/pylint#12022",
+   "url": "https://github.com/pylint-dev/pylint/issues/12022",
+   "title": "Crash in not-async-context-manager check when a metaclass sets `__aenter__`/`__aexit__` to an uninferable value",
+   "created": "2026-12-14",
+   "state": "CLOSED",
+   "reason": "COMPLETED"
+  },
+  {
+   "key": "pylint-dev/pylint#12024",
+   "url": "https://github.com/pylint-dev/pylint/issues/12024",
+   "title": "Crash in bad-reversed-sequence check when a metaclass sets `__reversed__` to an uninferable value",
+   "created": "2026-12-14",
+   "state": "CLOSED",
+   "reason": "COMPLETED"
+  },
+  {
    "key": "pymc-devs/pymc#8697",
    "url": "https://github.com/pymc-devs/pymc/issues/8697",
    "title": "BUG: `Model.set_dim` stores xarray DataArray coord values as a tuple of 0-d DataArrays",
@@ -2528,8 +2588,8 @@
    "url": "https://github.com/tensorly/tensorly/issues/740",
    "title": "`cp_permute_factors` raises AttributeError for a `(weights, factors)` tuple",
    "created": "2026-12-11",
-   "state": "OPEN",
-   "reason": null
+   "state": "CLOSED",
+   "reason": "COMPLETED"
   },
   {
    "key": "unionai-oss/pandera#2639",
