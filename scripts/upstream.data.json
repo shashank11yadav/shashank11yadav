@@ -600,6 +600,18 @@
    ]
   },
   {
+   "key": "apache/iceberg-python#4835",
+   "url": "https://github.com/apache/iceberg-python/pull/4835",
+   "title": "fix(io): apply the catalog SSL settings to S3V4RestSigner",
+   "created": "2026-12-15",
+   "state": "OPEN",
+   "draft": false,
+   "merged": "",
+   "fixes": [
+    "apache/iceberg-python#4834"
+   ]
+  },
+  {
    "key": "areal-project/AReaL#1973",
    "url": "https://github.com/areal-project/AReaL/pull/1973",
    "title": "fix(engine): recognize SGLang multimodal context overflow 400",
@@ -722,13 +734,37 @@
   {
    "key": "confident-ai/deepeval#4123",
    "url": "https://github.com/confident-ai/deepeval/pull/4123",
-   "title": "fix(dataset): serialize update_golden body in JSON mode",
+   "title": "fix(dataset): serialize update_golden, push and queue bodies in JSON mode",
    "created": "2026-12-14",
    "state": "OPEN",
    "draft": false,
    "merged": "",
    "fixes": [
     "confident-ai/deepeval#4122"
+   ]
+  },
+  {
+   "key": "confident-ai/deepeval#4143",
+   "url": "https://github.com/confident-ai/deepeval/pull/4143",
+   "title": "fix(cli): show diagnose report values as literal text",
+   "created": "2026-12-15",
+   "state": "OPEN",
+   "draft": false,
+   "merged": "",
+   "fixes": [
+    "confident-ai/deepeval#4142"
+   ]
+  },
+  {
+   "key": "confident-ai/deepeval#4145",
+   "url": "https://github.com/confident-ai/deepeval/pull/4145",
+   "title": "fix(metrics): render RetrievedContextData in turn recall and precision prompts",
+   "created": "2026-12-15",
+   "state": "OPEN",
+   "draft": false,
+   "merged": "",
+   "fixes": [
+    "confident-ai/deepeval#4144"
    ]
   },
   {
@@ -837,6 +873,18 @@
    "merged": "",
    "fixes": [
     "docling-project/docling#5703"
+   ]
+  },
+  {
+   "key": "docling-project/docling#5964",
+   "url": "https://github.com/docling-project/docling/pull/5964",
+   "title": "fix(extraction): report a repetition stop as a partial success",
+   "created": "2026-12-15",
+   "state": "OPEN",
+   "draft": false,
+   "merged": "",
+   "fixes": [
+    "docling-project/docling#5963"
    ]
   },
   {
@@ -1140,6 +1188,30 @@
    ]
   },
   {
+   "key": "hgrecco/pint#2650",
+   "url": "https://github.com/hgrecco/pint/pull/2650",
+   "title": "Format degree_Reaumur as valid siunitx",
+   "created": "2026-12-15",
+   "state": "OPEN",
+   "draft": false,
+   "merged": "",
+   "fixes": [
+    "hgrecco/pint#2649"
+   ]
+  },
+  {
+   "key": "hgrecco/pint#2652",
+   "url": "https://github.com/hgrecco/pint/pull/2652",
+   "title": "Reject quoted strings in expressions instead of ignoring them",
+   "created": "2026-12-15",
+   "state": "OPEN",
+   "draft": false,
+   "merged": "",
+   "fixes": [
+    "hgrecco/pint#2651"
+   ]
+  },
+  {
    "key": "huggingface/accelerate#4535",
    "url": "https://github.com/huggingface/accelerate/pull/4535",
    "title": "Clear Linear8bitLt int8 state when AlignDevicesHook first offloads weights",
@@ -1344,6 +1416,42 @@
    ]
   },
   {
+   "key": "pylint-dev/pylint#12042",
+   "url": "https://github.com/pylint-dev/pylint/pull/12042",
+   "title": "Fix false positive `unreachable` after a `match` case guard calls a terminating function",
+   "created": "2026-12-15",
+   "state": "OPEN",
+   "draft": false,
+   "merged": "",
+   "fixes": [
+    "pylint-dev/pylint#12041"
+   ]
+  },
+  {
+   "key": "pylint-dev/pylint#12046",
+   "url": "https://github.com/pylint-dev/pylint/pull/12046",
+   "title": "Fix crash when a decorator's metaclass descriptor attribute cannot be inferred",
+   "created": "2026-12-15",
+   "state": "OPEN",
+   "draft": false,
+   "merged": "",
+   "fixes": [
+    "pylint-dev/pylint#12045"
+   ]
+  },
+  {
+   "key": "pylint-dev/pylint#12048",
+   "url": "https://github.com/pylint-dev/pylint/pull/12048",
+   "title": "Fix consider-using-any-or-all false positive when the same bool is returned",
+   "created": "2026-12-15",
+   "state": "OPEN",
+   "draft": false,
+   "merged": "",
+   "fixes": [
+    "pylint-dev/pylint#12047"
+   ]
+  },
+  {
    "key": "pymc-devs/pymc#8698",
    "url": "https://github.com/pymc-devs/pymc/pull/8698",
    "title": "Fix xarray DataArray coord unwrapping in Model.set_dim",
@@ -1478,9 +1586,9 @@
    "url": "https://github.com/tensorly/tensorly/pull/739",
    "title": "Pad SVD init of CP factors to the rank when the SVD returns fewer columns",
    "created": "2026-12-10",
-   "state": "OPEN",
+   "state": "MERGED",
    "draft": false,
-   "merged": "",
+   "merged": "2026-12-15",
    "fixes": [
     "tensorly/tensorly#738"
    ]
@@ -1495,6 +1603,18 @@
    "merged": "2026-12-14",
    "fixes": [
     "tensorly/tensorly#740"
+   ]
+  },
+  {
+   "key": "tensorly/tensorly#754",
+   "url": "https://github.com/tensorly/tensorly/pull/754",
+   "title": "Accept and forward random_state in the TensorRing class",
+   "created": "2026-12-15",
+   "state": "MERGED",
+   "draft": false,
+   "merged": "2026-12-15",
+   "fixes": [
+    "tensorly/tensorly#753"
    ]
   },
   {
@@ -1880,6 +2000,14 @@
    "reason": "COMPLETED"
   },
   {
+   "key": "apache/iceberg-python#4834",
+   "url": "https://github.com/apache/iceberg-python/issues/4834",
+   "title": "REST catalog: S3V4RestSigner ignores the catalog `ssl` config (cabundle, client cert)",
+   "created": "2026-12-15",
+   "state": "OPEN",
+   "reason": null
+  },
+  {
    "key": "areal-project/AReaL#1972",
    "url": "https://github.com/areal-project/AReaL/issues/1972",
    "title": "[BUG] SGLangBackend.is_generation_rejection misses SGLang's multimodal \"prompt is too long\" 400",
@@ -1968,6 +2096,22 @@
    "reason": null
   },
   {
+   "key": "confident-ai/deepeval#4142",
+   "url": "https://github.com/confident-ai/deepeval/issues/4142",
+   "title": "`deepeval diagnose` crashes with MarkupError when a configured value contains Rich markup",
+   "created": "2026-12-15",
+   "state": "OPEN",
+   "reason": null
+  },
+  {
+   "key": "confident-ai/deepeval#4144",
+   "url": "https://github.com/confident-ai/deepeval/issues/4144",
+   "title": "TurnContextualRecallMetric sends RetrievedContextData reprs to the judge",
+   "created": "2026-12-15",
+   "state": "OPEN",
+   "reason": null
+  },
+  {
    "key": "cpburnz/python-pathspec#192",
    "url": "https://github.com/cpburnz/python-pathspec/issues/192",
    "title": "PathSpec.from_lines('gitignore', ['[z-a]']) raises re.error, Git accepts the pattern",
@@ -2048,6 +2192,14 @@
    "reason": null
   },
   {
+   "key": "docling-project/docling#5963",
+   "url": "https://github.com/docling-project/docling/issues/5963",
+   "title": "ExtractionVlmPipeline reports SUCCESS when the API stops generation for repetition",
+   "created": "2026-12-15",
+   "state": "OPEN",
+   "reason": null
+  },
+  {
    "key": "docling-project/docling-core#1091",
    "url": "https://github.com/docling-project/docling-core/issues/1091",
    "title": "DocLang deserializer drops an empty `<heading>` that the serializer emits",
@@ -2084,8 +2236,8 @@
    "url": "https://github.com/executablebooks/markdown-it-py/issues/492",
    "title": "🐛 linkify: bare URL not linkified after \"ſ\" or Kelvin sign, because SCHEME_RE uses re.IGNORECASE",
    "created": "2026-11-26",
-   "state": "OPEN",
-   "reason": null
+   "state": "CLOSED",
+   "reason": "COMPLETED"
   },
   {
    "key": "fsspec/filesystem_spec#2501",
@@ -2244,6 +2396,22 @@
    "url": "https://github.com/hgrecco/pint/issues/2617",
    "title": "`np.prod` / `np.nanprod` raise `ValueError` when `initial` is a Quantity with dimensions",
    "created": "2026-12-11",
+   "state": "OPEN",
+   "reason": null
+  },
+  {
+   "key": "hgrecco/pint#2649",
+   "url": "https://github.com/hgrecco/pint/issues/2649",
+   "title": "`Lx` format emits invalid LaTeX `\\degree_Reaumur` for degree_Reaumur",
+   "created": "2026-12-15",
+   "state": "OPEN",
+   "reason": null
+  },
+  {
+   "key": "hgrecco/pint#2651",
+   "url": "https://github.com/hgrecco/pint/issues/2651",
+   "title": "Quoted string token in an expression is silently dropped (`1 \"kg\"` parses as `1`)",
+   "created": "2026-12-15",
    "state": "OPEN",
    "reason": null
   },
@@ -2456,6 +2624,30 @@
    "reason": "COMPLETED"
   },
   {
+   "key": "pylint-dev/pylint#12041",
+   "url": "https://github.com/pylint-dev/pylint/issues/12041",
+   "title": "False positive `unreachable` after a `match` whose case guard calls `sys.exit()`",
+   "created": "2026-12-15",
+   "state": "OPEN",
+   "reason": null
+  },
+  {
+   "key": "pylint-dev/pylint#12045",
+   "url": "https://github.com/pylint-dev/pylint/issues/12045",
+   "title": "Crash (astroid-error) on a method decorated with a class whose metaclass sets `__get__` to an uninferable value",
+   "created": "2026-12-15",
+   "state": "OPEN",
+   "reason": null
+  },
+  {
+   "key": "pylint-dev/pylint#12047",
+   "url": "https://github.com/pylint-dev/pylint/issues/12047",
+   "title": "consider-using-any-or-all suggests a wrong rewrite when the loop and the final return give the same boolean",
+   "created": "2026-12-15",
+   "state": "OPEN",
+   "reason": null
+  },
+  {
    "key": "pymc-devs/pymc#8697",
    "url": "https://github.com/pymc-devs/pymc/issues/8697",
    "title": "BUG: `Model.set_dim` stores xarray DataArray coord values as a tuple of 0-d DataArrays",
@@ -2580,14 +2772,22 @@
    "url": "https://github.com/tensorly/tensorly/issues/738",
    "title": "parafac with SVD init raises ValueError when the rank and one mode both exceed the product of the other modes",
    "created": "2026-12-10",
-   "state": "OPEN",
-   "reason": null
+   "state": "CLOSED",
+   "reason": "COMPLETED"
   },
   {
    "key": "tensorly/tensorly#740",
    "url": "https://github.com/tensorly/tensorly/issues/740",
    "title": "`cp_permute_factors` raises AttributeError for a `(weights, factors)` tuple",
    "created": "2026-12-11",
+   "state": "CLOSED",
+   "reason": "COMPLETED"
+  },
+  {
+   "key": "tensorly/tensorly#753",
+   "url": "https://github.com/tensorly/tensorly/issues/753",
+   "title": "TensorRing class has no `random_state` parameter, unlike TensorTrain and tensor_ring()",
+   "created": "2026-12-15",
    "state": "CLOSED",
    "reason": "COMPLETED"
   },
