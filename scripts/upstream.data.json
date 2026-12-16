@@ -23,7 +23,7 @@
   },
   "agno-agi/agno": {
    "stars": "44K",
-   "about": "The self-managing agent platform"
+   "about": "The proactive agent platform"
   },
   "apache/arrow-nanoarrow": {
    "stars": "252",
@@ -116,6 +116,10 @@
   "pymc-devs/pymc": {
    "stars": "9.9K",
    "about": "Bayesian Modeling and Probabilistic Programming in Python"
+  },
+  "pyro-ppl/numpyro": {
+   "stars": "2.8K",
+   "about": "Probabilistic programming with NumPy powered by JAX for autograd and JIT compilation to GPU/TPU/CPU."
   },
   "python-validators/validators": {
    "stars": "1.1K",
@@ -940,7 +944,7 @@
    "url": "https://github.com/executablebooks/markdown-it-py/pull/493",
    "title": "🐛 Match linkify schemes as ASCII only",
    "created": "2026-11-26",
-   "state": "OPEN",
+   "state": "CLOSED",
    "draft": false,
    "merged": "",
    "fixes": [
@@ -1461,6 +1465,18 @@
    "merged": "",
    "fixes": [
     "pymc-devs/pymc#8697"
+   ]
+  },
+  {
+   "key": "pyro-ppl/numpyro#2488",
+   "url": "https://github.com/pyro-ppl/numpyro/pull/2488",
+   "title": "fix(distributions): avoid NaN gradient of Kumaraswamy.log_prob at zero",
+   "created": "2026-12-16",
+   "state": "OPEN",
+   "draft": false,
+   "merged": "",
+   "fixes": [
+    "pyro-ppl/numpyro#2487"
    ]
   },
   {
@@ -2652,6 +2668,14 @@
    "url": "https://github.com/pymc-devs/pymc/issues/8697",
    "title": "BUG: `Model.set_dim` stores xarray DataArray coord values as a tuple of 0-d DataArrays",
    "created": "2026-12-04",
+   "state": "OPEN",
+   "reason": null
+  },
+  {
+   "key": "pyro-ppl/numpyro#2487",
+   "url": "https://github.com/pyro-ppl/numpyro/issues/2487",
+   "title": "Kumaraswamy.log_prob gradient w.r.t. value is NaN at value=0 when concentration1=1",
+   "created": "2026-12-16",
    "state": "OPEN",
    "reason": null
   },
