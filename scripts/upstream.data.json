@@ -58,7 +58,7 @@
    "about": "Get your documents ready for gen AI"
   },
   "docling-project/docling-core": {
-   "stars": "308",
+   "stars": "309",
    "about": "Docling core data types and transformations"
   },
   "executablebooks/markdown-it-py": {
@@ -889,6 +889,18 @@
    "merged": "",
    "fixes": [
     "docling-project/docling#5963"
+   ]
+  },
+  {
+   "key": "docling-project/docling#6005",
+   "url": "https://github.com/docling-project/docling/pull/6005",
+   "title": "fix(pptx): map Symbol font characters in chart titles",
+   "created": "2026-12-16",
+   "state": "OPEN",
+   "draft": false,
+   "merged": "",
+   "fixes": [
+    "docling-project/docling#6004"
    ]
   },
   {
@@ -2212,6 +2224,14 @@
    "url": "https://github.com/docling-project/docling/issues/5963",
    "title": "ExtractionVlmPipeline reports SUCCESS when the API stops generation for repetition",
    "created": "2026-12-15",
+   "state": "OPEN",
+   "reason": null
+  },
+  {
+   "key": "docling-project/docling#6004",
+   "url": "https://github.com/docling-project/docling/issues/6004",
+   "title": "PPTX backend: chart titles keep Symbol-font private-use characters (U+F0xx) unmapped",
+   "created": "2026-12-16",
    "state": "OPEN",
    "reason": null
   },
