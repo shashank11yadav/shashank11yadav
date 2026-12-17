@@ -86,7 +86,7 @@
    "about": "🤗 The largest hub of ready-to-use datasets for AI models with fast, easy-to-use and efficient data manipulation tools"
   },
   "huggingface/huggingface_hub": {
-   "stars": "4.1K",
+   "stars": "4.2K",
    "about": "The official CLI and Python client for the Hugging Face Hub."
   },
   "huggingface/sentence-transformers": {
@@ -1112,9 +1112,9 @@
    "url": "https://github.com/fsspec/s3fs/pull/1105",
    "title": "Reject versioned destinations in pipe_file",
    "created": "2026-12-04",
-   "state": "OPEN",
+   "state": "MERGED",
    "draft": false,
-   "merged": "",
+   "merged": "2026-12-17",
    "fixes": [
     "fsspec/s3fs#1104"
    ]
@@ -1484,7 +1484,7 @@
    "url": "https://github.com/pyro-ppl/numpyro/pull/2488",
    "title": "fix(distributions): avoid NaN gradient of Kumaraswamy.log_prob at zero",
    "created": "2026-12-16",
-   "state": "OPEN",
+   "state": "CLOSED",
    "draft": false,
    "merged": "",
    "fixes": [
@@ -1940,6 +1940,14 @@
    "reason": null
   },
   {
+   "key": "agno-agi/agno#12475",
+   "url": "https://github.com/agno-agi/agno/issues/12475",
+   "title": "[Bug] Scheduler background-run poll stores the raw response body as the run error",
+   "created": "2026-12-17",
+   "state": "OPEN",
+   "reason": null
+  },
+  {
    "key": "apache/arrow-nanoarrow#1013",
    "url": "https://github.com/apache/arrow-nanoarrow/issues/1013",
    "title": "ArrowIpcDecoderVerifyFooter() reads out of bounds when the footer size is close to INT32_MAX",
@@ -2376,8 +2384,8 @@
    "url": "https://github.com/fsspec/s3fs/issues/1104",
    "title": "pipe_file silently ignores ?versionId in the destination and writes a new version",
    "created": "2026-12-04",
-   "state": "OPEN",
-   "reason": null
+   "state": "CLOSED",
+   "reason": "COMPLETED"
   },
   {
    "key": "fsspec/s3fs#1106",
@@ -2696,8 +2704,8 @@
    "url": "https://github.com/pyro-ppl/numpyro/issues/2487",
    "title": "Kumaraswamy.log_prob gradient w.r.t. value is NaN at value=0 when concentration1=1",
    "created": "2026-12-16",
-   "state": "OPEN",
-   "reason": null
+   "state": "CLOSED",
+   "reason": "COMPLETED"
   },
   {
    "key": "python-validators/validators#603",
