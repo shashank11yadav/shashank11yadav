@@ -1288,6 +1288,18 @@
    ]
   },
   {
+   "key": "huggingface/sentence-transformers#4633",
+   "url": "https://github.com/huggingface/sentence-transformers/pull/4633",
+   "title": "[fix] Support mixed query and document dtypes in XTR scoring",
+   "created": "2026-12-18",
+   "state": "OPEN",
+   "draft": false,
+   "merged": "",
+   "fixes": [
+    "huggingface/sentence-transformers#4632"
+   ]
+  },
+  {
    "key": "joblib/joblib#1945",
    "url": "https://github.com/joblib/joblib/pull/1945",
    "title": "FIX Memory accepts any os.PathLike location",
@@ -1508,9 +1520,9 @@
    "url": "https://github.com/python-visualization/folium/pull/2393",
    "title": "Return self from DualMap.add_child",
    "created": "2026-12-01",
-   "state": "OPEN",
+   "state": "MERGED",
    "draft": false,
-   "merged": "",
+   "merged": "2026-12-18",
    "fixes": [
     "python-visualization/folium#2392"
    ]
@@ -2548,6 +2560,14 @@
    "reason": "COMPLETED"
   },
   {
+   "key": "huggingface/sentence-transformers#4632",
+   "url": "https://github.com/huggingface/sentence-transformers/issues/4632",
+   "title": "xtr_scores raises RuntimeError for mixed query/document dtypes (maxsim accepts them since #4591)",
+   "created": "2026-12-18",
+   "state": "OPEN",
+   "reason": null
+  },
+  {
    "key": "joblib/joblib#1944",
    "url": "https://github.com/joblib/joblib/issues/1944",
    "title": "Memory(location=...) disables caching for os.PathLike objects that are not pathlib.Path",
@@ -2720,8 +2740,8 @@
    "url": "https://github.com/python-visualization/folium/issues/2392",
    "title": "DualMap.add_child returns None, so chained add_child calls fail",
    "created": "2026-12-01",
-   "state": "OPEN",
-   "reason": null
+   "state": "CLOSED",
+   "reason": "COMPLETED"
   },
   {
    "key": "python-visualization/folium#2394",
