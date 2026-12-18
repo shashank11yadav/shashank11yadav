@@ -58,7 +58,7 @@
    "about": "Get your documents ready for gen AI"
   },
   "docling-project/docling-core": {
-   "stars": "309",
+   "stars": "310",
    "about": "Docling core data types and transformations"
   },
   "executablebooks/markdown-it-py": {
@@ -98,7 +98,7 @@
    "about": "Computing with Python functions."
   },
   "msgspec/msgspec": {
-   "stars": "4.2K",
+   "stars": "4.3K",
    "about": "A fast serialization and validation library, with builtin support for JSON, MessagePack, YAML, and TOML"
   },
   "psf/black": {
