@@ -1944,8 +1944,8 @@
    "url": "https://github.com/agno-agi/agno/issues/12475",
    "title": "[Bug] Scheduler background-run poll stores the raw response body as the run error",
    "created": "2026-12-17",
-   "state": "OPEN",
-   "reason": null
+   "state": "CLOSED",
+   "reason": "COMPLETED"
   },
   {
    "key": "apache/arrow-nanoarrow#1013",
