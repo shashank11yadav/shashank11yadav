@@ -1472,9 +1472,9 @@
    "url": "https://github.com/pylint-dev/pylint/pull/12048",
    "title": "Fix consider-using-any-or-all false positive when the same bool is returned",
    "created": "2026-12-15",
-   "state": "OPEN",
+   "state": "MERGED",
    "draft": false,
-   "merged": "",
+   "merged": "2026-12-19",
    "fixes": [
     "pylint-dev/pylint#12047"
    ]
@@ -2708,8 +2708,8 @@
    "url": "https://github.com/pylint-dev/pylint/issues/12047",
    "title": "consider-using-any-or-all suggests a wrong rewrite when the loop and the final return give the same boolean",
    "created": "2026-12-15",
-   "state": "OPEN",
-   "reason": null
+   "state": "CLOSED",
+   "reason": "COMPLETED"
   },
   {
    "key": "pymc-devs/pymc#8697",
