@@ -448,6 +448,18 @@
    ]
   },
   {
+   "key": "PyCQA/docformatter#459",
+   "url": "https://github.com/PyCQA/docformatter/pull/459",
+   "title": "fix: accept literal percent signs in all INI options",
+   "created": "2026-12-20",
+   "state": "MERGED",
+   "draft": false,
+   "merged": "2026-12-20",
+   "fixes": [
+    "PyCQA/docformatter#458"
+   ]
+  },
+  {
    "key": "Unstructured-IO/unstructured#4671",
    "url": "https://github.com/Unstructured-IO/unstructured/pull/4671",
    "title": "fix(email): keep the bytes of a binary file inside a multipart/* attachment",
@@ -1156,6 +1168,18 @@
    ]
   },
   {
+   "key": "fsspec/s3fs#1133",
+   "url": "https://github.com/fsspec/s3fs/pull/1133",
+   "title": "Reject versioned destinations in put_file",
+   "created": "2026-12-20",
+   "state": "OPEN",
+   "draft": false,
+   "merged": "",
+   "fixes": [
+    "fsspec/s3fs#1132"
+   ]
+  },
+  {
    "key": "hgrecco/pint#2560",
    "url": "https://github.com/hgrecco/pint/pull/2560",
    "title": "Fix numpy.linalg.tensorsolve rejecting positional axes argument",
@@ -1225,6 +1249,18 @@
    "merged": "",
    "fixes": [
     "hgrecco/pint#2651"
+   ]
+  },
+  {
+   "key": "hgrecco/pint#2664",
+   "url": "https://github.com/hgrecco/pint/pull/2664",
+   "title": "Respect the ^ format flag when formatting a Measurement",
+   "created": "2026-12-20",
+   "state": "OPEN",
+   "draft": false,
+   "merged": "",
+   "fixes": [
+    "hgrecco/pint#2663"
    ]
   },
   {
@@ -1880,6 +1916,14 @@
    "reason": "COMPLETED"
   },
   {
+   "key": "PyCQA/docformatter#458",
+   "url": "https://github.com/PyCQA/docformatter/issues/458",
+   "title": "fix: accept literal percent signs in all INI options, not only exclude and non-cap",
+   "created": "2026-12-20",
+   "state": "CLOSED",
+   "reason": "COMPLETED"
+  },
+  {
    "key": "Unstructured-IO/unstructured#4670",
    "url": "https://github.com/Unstructured-IO/unstructured/issues/4670",
    "title": "bug/partition-email-corrupts-nested-multipart-attachment",
@@ -2424,6 +2468,14 @@
    "reason": null
   },
   {
+   "key": "fsspec/s3fs#1132",
+   "url": "https://github.com/fsspec/s3fs/issues/1132",
+   "title": "put_file silently writes a new object when the destination has an explicit ?versionId=",
+   "created": "2026-12-20",
+   "state": "OPEN",
+   "reason": null
+  },
+  {
    "key": "hgrecco/pint#2559",
    "url": "https://github.com/hgrecco/pint/issues/2559",
    "title": "np.linalg.tensorsolve(a, b, axes) raises TypeError on Quantities when axes is passed positionally",
@@ -2468,6 +2520,14 @@
    "url": "https://github.com/hgrecco/pint/issues/2651",
    "title": "Quoted string token in an expression is silently dropped (`1 \"kg\"` parses as `1`)",
    "created": "2026-12-15",
+   "state": "OPEN",
+   "reason": null
+  },
+  {
+   "key": "hgrecco/pint#2663",
+   "url": "https://github.com/hgrecco/pint/issues/2663",
+   "title": "The `^` format flag is ignored when formatting a Measurement (negative powers print as `1/s`)",
+   "created": "2026-12-20",
    "state": "OPEN",
    "reason": null
   },
@@ -2756,8 +2816,8 @@
    "url": "https://github.com/python-visualization/folium/issues/2396",
    "title": "ColorLine raises ValueError when `colors` is a generator",
    "created": "2026-12-03",
-   "state": "OPEN",
-   "reason": null
+   "state": "CLOSED",
+   "reason": "COMPLETED"
   },
   {
    "key": "python-visualization/folium#2402",
