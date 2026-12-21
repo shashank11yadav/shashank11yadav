@@ -620,9 +620,9 @@
    "url": "https://github.com/apache/iceberg-python/pull/4835",
    "title": "fix(io): apply the catalog SSL settings to S3V4RestSigner",
    "created": "2026-12-15",
-   "state": "OPEN",
+   "state": "MERGED",
    "draft": false,
-   "merged": "",
+   "merged": "2026-12-20",
    "fixes": [
     "apache/iceberg-python#4834"
    ]
@@ -2096,8 +2096,8 @@
    "url": "https://github.com/apache/iceberg-python/issues/4834",
    "title": "REST catalog: S3V4RestSigner ignores the catalog `ssl` config (cabundle, client cert)",
    "created": "2026-12-15",
-   "state": "OPEN",
-   "reason": null
+   "state": "CLOSED",
+   "reason": "COMPLETED"
   },
   {
    "key": "areal-project/AReaL#1972",
