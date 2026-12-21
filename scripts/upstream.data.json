@@ -58,7 +58,7 @@
    "about": "Get your documents ready for gen AI"
   },
   "docling-project/docling-core": {
-   "stars": "310",
+   "stars": "311",
    "about": "Docling core data types and transformations"
   },
   "executablebooks/markdown-it-py": {
@@ -1568,9 +1568,9 @@
    "url": "https://github.com/python-visualization/folium/pull/2395",
    "title": "Fix Search on TopoJson objects that are a single geometry",
    "created": "2026-12-02",
-   "state": "OPEN",
+   "state": "MERGED",
    "draft": false,
-   "merged": "",
+   "merged": "2026-12-21",
    "fixes": [
     "python-visualization/folium#2394"
    ]
@@ -2808,8 +2808,8 @@
    "url": "https://github.com/python-visualization/folium/issues/2394",
    "title": "Search raises KeyError for a TopoJson whose object is a single geometry",
    "created": "2026-12-02",
-   "state": "OPEN",
-   "reason": null
+   "state": "CLOSED",
+   "reason": "COMPLETED"
   },
   {
    "key": "python-visualization/folium#2396",
