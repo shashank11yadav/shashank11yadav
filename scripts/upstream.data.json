@@ -14,7 +14,7 @@
    "about": ""
   },
   "PyCQA/docformatter": {
-   "stars": "602",
+   "stars": "601",
    "about": "Formats docstrings to follow PEP 257"
   },
   "Unstructured-IO/unstructured": {
@@ -1328,9 +1328,9 @@
    "url": "https://github.com/huggingface/sentence-transformers/pull/4633",
    "title": "[fix] Support mixed query and document dtypes in XTR scoring",
    "created": "2026-12-18",
-   "state": "OPEN",
+   "state": "MERGED",
    "draft": false,
-   "merged": "",
+   "merged": "2026-12-21",
    "fixes": [
     "huggingface/sentence-transformers#4632"
    ]
@@ -1580,9 +1580,9 @@
    "url": "https://github.com/python-visualization/folium/pull/2397",
    "title": "Accept iterators for ColorLine colors",
    "created": "2026-12-03",
-   "state": "OPEN",
+   "state": "MERGED",
    "draft": false,
-   "merged": "",
+   "merged": "2026-12-21",
    "fixes": [
     "python-visualization/folium#2396"
    ]
@@ -2624,8 +2624,8 @@
    "url": "https://github.com/huggingface/sentence-transformers/issues/4632",
    "title": "xtr_scores raises RuntimeError for mixed query/document dtypes (maxsim accepts them since #4591)",
    "created": "2026-12-18",
-   "state": "OPEN",
-   "reason": null
+   "state": "CLOSED",
+   "reason": "COMPLETED"
   },
   {
    "key": "joblib/joblib#1944",
