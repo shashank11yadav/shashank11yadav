@@ -908,9 +908,9 @@
    "url": "https://github.com/docling-project/docling/pull/6005",
    "title": "fix(pptx): map Symbol font characters in chart titles",
    "created": "2026-12-16",
-   "state": "OPEN",
+   "state": "MERGED",
    "draft": false,
-   "merged": "",
+   "merged": "2026-12-22",
    "fixes": [
     "docling-project/docling#6004"
    ]
@@ -2296,8 +2296,8 @@
    "url": "https://github.com/docling-project/docling/issues/6004",
    "title": "PPTX backend: chart titles keep Symbol-font private-use characters (U+F0xx) unmapped",
    "created": "2026-12-16",
-   "state": "OPEN",
-   "reason": null
+   "state": "CLOSED",
+   "reason": "COMPLETED"
   },
   {
    "key": "docling-project/docling-core#1091",
