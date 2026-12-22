@@ -1540,6 +1540,18 @@
    ]
   },
   {
+   "key": "pyro-ppl/numpyro#2524",
+   "url": "https://github.com/pyro-ppl/numpyro/pull/2524",
+   "title": "fix(contrib.einstein): accept callable objects as init_loc_fn in SteinVI",
+   "created": "2026-12-22",
+   "state": "CLOSED",
+   "draft": false,
+   "merged": "",
+   "fixes": [
+    "pyro-ppl/numpyro#2523"
+   ]
+  },
+  {
    "key": "python-validators/validators#604",
    "url": "https://github.com/python-validators/validators/pull/604",
    "title": "Reject trailing newline in percent-decoded URL userinfo",
@@ -2786,6 +2798,14 @@
    "created": "2026-12-16",
    "state": "CLOSED",
    "reason": "COMPLETED"
+  },
+  {
+   "key": "pyro-ppl/numpyro#2523",
+   "url": "https://github.com/pyro-ppl/numpyro/issues/2523",
+   "title": "SteinVI raises AttributeError for an AutoGuide whose init_loc_fn is a callable instance",
+   "created": "2026-12-22",
+   "state": "CLOSED",
+   "reason": "NOT_PLANNED"
   },
   {
    "key": "python-validators/validators#603",
