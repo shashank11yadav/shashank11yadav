@@ -154,7 +154,7 @@
   {
    "key": "Arize-ai/openinference#4560",
    "url": "https://github.com/Arize-ai/openinference/pull/4560",
-   "title": "fix(openai-agents): keep generated image base64 out of output.value",
+   "title": "fix(openai-agents): record generated images as maskable image content",
    "created": "2026-12-05",
    "state": "OPEN",
    "draft": false,
@@ -625,6 +625,18 @@
    "merged": "2026-12-20",
    "fixes": [
     "apache/iceberg-python#4834"
+   ]
+  },
+  {
+   "key": "apache/iceberg-python#5001",
+   "url": "https://github.com/apache/iceberg-python/pull/5001",
+   "title": "Catalog: refuse non-Iceberg tables in create_table_transaction",
+   "created": "2026-12-23",
+   "state": "MERGED",
+   "draft": false,
+   "merged": "2026-12-23",
+   "fixes": [
+    "apache/iceberg-python#5000"
    ]
   },
   {
@@ -1336,6 +1348,18 @@
    ]
   },
   {
+   "key": "huggingface/sentence-transformers#4712",
+   "url": "https://github.com/huggingface/sentence-transformers/pull/4712",
+   "title": "[fix] Skip out-of-vocabulary IDF tokens in SparseStaticEmbedding.from_json",
+   "created": "2026-12-23",
+   "state": "OPEN",
+   "draft": false,
+   "merged": "",
+   "fixes": [
+    "huggingface/sentence-transformers#4711"
+   ]
+  },
+  {
    "key": "joblib/joblib#1945",
    "url": "https://github.com/joblib/joblib/pull/1945",
    "title": "FIX Memory accepts any os.PathLike location",
@@ -2016,6 +2040,14 @@
    "reason": "COMPLETED"
   },
   {
+   "key": "agno-agi/agno#12631",
+   "url": "https://github.com/agno-agi/agno/issues/12631",
+   "title": "[Bug] Codex plan-login advisory lock can leak on a pooled connection when acquiring it fails",
+   "created": "2026-12-23",
+   "state": "OPEN",
+   "reason": null
+  },
+  {
    "key": "apache/arrow-nanoarrow#1013",
    "url": "https://github.com/apache/arrow-nanoarrow/issues/1013",
    "title": "ArrowIpcDecoderVerifyFooter() reads out of bounds when the footer size is close to INT32_MAX",
@@ -2108,6 +2140,14 @@
    "url": "https://github.com/apache/iceberg-python/issues/4834",
    "title": "REST catalog: S3V4RestSigner ignores the catalog `ssl` config (cabundle, client cert)",
    "created": "2026-12-15",
+   "state": "CLOSED",
+   "reason": "COMPLETED"
+  },
+  {
+   "key": "apache/iceberg-python#5000",
+   "url": "https://github.com/apache/iceberg-python/issues/5000",
+   "title": "create_table_transaction does not raise TableAlreadyExistsError for a non-Iceberg table of the same name (Glue, DynamoDB)",
+   "created": "2026-12-23",
    "state": "CLOSED",
    "reason": "COMPLETED"
   },
@@ -2638,6 +2678,14 @@
    "created": "2026-12-18",
    "state": "CLOSED",
    "reason": "COMPLETED"
+  },
+  {
+   "key": "huggingface/sentence-transformers#4711",
+   "url": "https://github.com/huggingface/sentence-transformers/issues/4711",
+   "title": "SparseStaticEmbedding.from_json writes out-of-vocabulary IDF tokens into the unk token's weight",
+   "created": "2026-12-23",
+   "state": "OPEN",
+   "reason": null
   },
   {
    "key": "joblib/joblib#1944",
