@@ -488,7 +488,7 @@
    "url": "https://github.com/Unstructured-IO/unstructured/pull/4887",
    "title": "fix(xlsx): keep a repeated header label as written instead of Pandas' \"name.1\"",
    "created": "2026-12-04",
-   "state": "OPEN",
+   "state": "CLOSED",
    "draft": false,
    "merged": "",
    "fixes": [
