@@ -572,9 +572,9 @@
    "url": "https://github.com/apache/iceberg-python/pull/4439",
    "title": "Fix row ID scan with a filter when a column is named __iceberg_file_position",
    "created": "2026-11-19",
-   "state": "OPEN",
+   "state": "MERGED",
    "draft": false,
-   "merged": "",
+   "merged": "2026-12-25",
    "fixes": [
     "apache/iceberg-python#4438"
    ]
@@ -2108,8 +2108,8 @@
    "url": "https://github.com/apache/iceberg-python/issues/4438",
    "title": "Scan with `_row_id` and a row filter raises KeyError when a data column is named `__iceberg_file_position`",
    "created": "2026-11-19",
-   "state": "OPEN",
-   "reason": null
+   "state": "CLOSED",
+   "reason": "COMPLETED"
   },
   {
    "key": "apache/iceberg-python#4619",
