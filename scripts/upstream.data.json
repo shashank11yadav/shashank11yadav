@@ -460,6 +460,18 @@
    ]
   },
   {
+   "key": "PyCQA/docformatter#491",
+   "url": "https://github.com/PyCQA/docformatter/pull/491",
+   "title": "fix: recognize NumPy Attributes and Methods section headers",
+   "created": "2026-12-26",
+   "state": "OPEN",
+   "draft": false,
+   "merged": "",
+   "fixes": [
+    "PyCQA/docformatter#490"
+   ]
+  },
+  {
    "key": "Unstructured-IO/unstructured#4671",
    "url": "https://github.com/Unstructured-IO/unstructured/pull/4671",
    "title": "fix(email): keep the bytes of a binary file inside a multipart/* attachment",
@@ -1958,6 +1970,14 @@
    "created": "2026-12-20",
    "state": "CLOSED",
    "reason": "COMPLETED"
+  },
+  {
+   "key": "PyCQA/docformatter#490",
+   "url": "https://github.com/PyCQA/docformatter/issues/490",
+   "title": "fix: NumPy \"Attributes\" and \"Methods\" sections are merged into the body with --rest-section-adorns",
+   "created": "2026-12-26",
+   "state": "OPEN",
+   "reason": null
   },
   {
    "key": "Unstructured-IO/unstructured#4670",
