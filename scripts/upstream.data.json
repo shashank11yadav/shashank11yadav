@@ -42,7 +42,7 @@
    "about": "The RL Bridge for LLM-based Agent Applications. Made Simple & Flexible."
   },
   "confident-ai/deepeval": {
-   "stars": "20K",
+   "stars": "21K",
    "about": "The LLM Evaluation Framework"
   },
   "cpburnz/python-pathspec": {
@@ -1400,9 +1400,9 @@
    "url": "https://github.com/msgspec/msgspec/pull/1389",
    "title": "Fix Raw fields on required TypedDict keys and default_factory fields",
    "created": "2026-11-30",
-   "state": "OPEN",
+   "state": "MERGED",
    "draft": false,
-   "merged": "",
+   "merged": "2026-12-27",
    "fixes": [
     "msgspec/msgspec#1388"
    ]
@@ -2728,8 +2728,8 @@
    "url": "https://github.com/msgspec/msgspec/issues/1388",
    "title": "`msgspec.Raw` as a required `TypedDict` value is rejected: \"Expected `raw`, got `array`\"",
    "created": "2026-11-30",
-   "state": "OPEN",
-   "reason": null
+   "state": "CLOSED",
+   "reason": "COMPLETED"
   },
   {
    "key": "msgspec/msgspec#1407",
