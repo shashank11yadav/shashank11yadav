@@ -54,7 +54,7 @@
    "about": "Open-source AI orchestration framework for building context-engineered, production-ready LLM applications. Design modular pipelines and agent workflows with explicit control over retrieval, routing, memory, and generation. Built for scalable agents, RAG, multimodal applications, semantic search, and conversational systems."
   },
   "docling-project/docling": {
-   "stars": "72K",
+   "stars": "73K",
    "about": "Get your documents ready for gen AI"
   },
   "docling-project/docling-core": {
@@ -74,7 +74,7 @@
    "about": "S3 Filesystem "
   },
   "hgrecco/pint": {
-   "stars": "2.8K",
+   "stars": "2.9K",
    "about": "Operate and manipulate physical quantities in Python"
   },
   "huggingface/accelerate": {
