@@ -464,9 +464,9 @@
    "url": "https://github.com/PyCQA/docformatter/pull/491",
    "title": "fix: recognize NumPy Attributes and Methods section headers",
    "created": "2026-12-26",
-   "state": "OPEN",
+   "state": "MERGED",
    "draft": false,
-   "merged": "",
+   "merged": "2026-12-30",
    "fixes": [
     "PyCQA/docformatter#490"
    ]
@@ -1976,8 +1976,8 @@
    "url": "https://github.com/PyCQA/docformatter/issues/490",
    "title": "fix: NumPy \"Attributes\" and \"Methods\" sections are merged into the body with --rest-section-adorns",
    "created": "2026-12-26",
-   "state": "OPEN",
-   "reason": null
+   "state": "CLOSED",
+   "reason": "COMPLETED"
   },
   {
    "key": "Unstructured-IO/unstructured#4670",
