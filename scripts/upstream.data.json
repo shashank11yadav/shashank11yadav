@@ -26,7 +26,7 @@
    "about": "The proactive agent platform"
   },
   "apache/arrow-nanoarrow": {
-   "stars": "252",
+   "stars": "253",
    "about": "Helpers for Arrow C Data & Arrow C Stream interfaces"
   },
   "apache/arrow-rs": {
@@ -78,7 +78,7 @@
    "about": "Operate and manipulate physical quantities in Python"
   },
   "huggingface/accelerate": {
-   "stars": "10.0K",
+   "stars": "10K",
    "about": "🚀 A simple way to launch, train, and use PyTorch models on almost any device and distributed configuration, automatic mixed precision (including fp8), and easy-to-configure FSDP and DeepSpeed support"
   },
   "huggingface/datasets": {
