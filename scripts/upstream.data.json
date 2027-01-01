@@ -1448,9 +1448,9 @@
    "url": "https://github.com/pydantic/pydantic-settings/pull/1198",
    "title": "Prefer the exact-name secret file over a case-variant match",
    "created": "2026-12-04",
-   "state": "OPEN",
+   "state": "MERGED",
    "draft": false,
-   "merged": "",
+   "merged": "2027-01-01",
    "fixes": [
     "pydantic/pydantic-settings#1197"
    ]
@@ -2776,8 +2776,8 @@
    "url": "https://github.com/pydantic/pydantic-settings/issues/1197",
    "title": "`secrets_dir` with `case_sensitive=False` picks the first case-insensitive match, not the exact-name file",
    "created": "2026-12-04",
-   "state": "OPEN",
-   "reason": null
+   "state": "CLOSED",
+   "reason": "COMPLETED"
   },
   {
    "key": "pylint-dev/pylint#11878",
