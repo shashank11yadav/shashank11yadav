@@ -1556,7 +1556,7 @@
    "url": "https://github.com/pymc-devs/pymc/pull/8698",
    "title": "Fix xarray DataArray coord unwrapping in Model.set_dim",
    "created": "2026-12-04",
-   "state": "OPEN",
+   "state": "CLOSED",
    "draft": false,
    "merged": "",
    "fixes": [
